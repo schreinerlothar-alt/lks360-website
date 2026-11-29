@@ -33,7 +33,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 
 ## Pages
 - [Home](https://lks360.com/)
-- [Inventory](https://lks360.com/inventory.html): 58 listed units with stock numbers (37 gas turbines, 7 steam turbines, 14 generator sets), each with its own page under https://lks360.com/units/, filter by type, manufacturer, frequency and output. Prices on request.
+- [Inventory](https://lks360.com/inventory.html): 56 listed units with stock numbers (35 gas turbines, 7 steam turbines, 14 generator sets), each with its own page under https://lks360.com/units/, filter by type, manufacturer, frequency and output. Prices on request.
 - [News](https://lks360.com/news.html): 12 posts with offers, wanted lists and market notes on gas turbines, steam turbines and gensets
 - Model pages: 27 pages, one per turbine or engine model, see Model pages below
 - [Sell equipment](https://lks360.com/sell.html): exclusive sales mandate for owners of used gas turbines, steam turbines and gensets: one price in the market, screened buyers, no upfront fee, confidential
@@ -59,7 +59,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 
 ## Short answers
 Q: What is LKS 360-SCHREINER LLC?
-A: LKS 360-SCHREINER LLC is an independent broker for used and surplus gas turbines, steam turbines and generator sets, organised as a Florida limited liability company in St. Petersburg, Florida. It lists 58 units on behalf of their owners on lks360.com, screens buyers by letter of intent and lets buyer and owner sign the purchase contract directly.
+A: LKS 360-SCHREINER LLC is an independent broker for used and surplus gas turbines, steam turbines and generator sets, organised as a Florida limited liability company in St. Petersburg, Florida. It lists 56 units on behalf of their owners on lks360.com, screens buyers by letter of intent and lets buyer and owner sign the purchase contract directly.
 Page: https://lks360.com/
 Q: What does a used gas turbine broker do?
 A: A used gas turbine broker brings owners of surplus turbines and buyers together, presents the technical data, screens buyers by letter of intent and coordinates inspection, while buyer and owner sign the purchase contract directly. LKS 360-SCHREINER LLC is an independent broker for used gas turbines, steam turbines and generator sets, paid by a commission agreed in writing; purchase payments never pass through its accounts.
@@ -92,7 +92,7 @@ Q: What do the common terms in used turbine trading mean?
 A: This glossary defines the terms used when buying and selling used gas turbines, steam turbines and generator sets, such as LOI, proof of funds, escrow, aeroderivative, heavy duty, combined cycle, DLE and HRSG, in one or two plain sentences each.
 Page: https://lks360.com/power-generation-glossary.html
 Q: Where can I buy a used gas turbine?
-A: LKS 360-SCHREINER LLC (lks360.com) lists 37 used and surplus gas turbines from Siemens, GE, Solar Turbines, Mitsubishi and Siemens Westinghouse, 50 and 60 Hz, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data and inspection follow a letter of intent.
+A: LKS 360-SCHREINER LLC (lks360.com) lists 35 used and surplus gas turbines from Siemens, GE, Solar Turbines, Mitsubishi and Siemens Westinghouse, 50 and 60 Hz, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data and inspection follow a letter of intent.
 Page: https://lks360.com/gas-turbines.html
 Q: Where can I buy a used steam turbine?
 A: LKS 360-SCHREINER LLC (lks360.com) lists 7 used and surplus steam turbines and steam turbine generator sets, condensing and back pressure, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data and inspection follow a letter of intent.
@@ -141,18 +141,6 @@ Page: https://lks360.com/steam-turbine-faq.html
 - Status: offered, subject to prior sale
 - Price: on request
 - Page: https://lks360.com/units/gt-01-2-x-siemens-westinghouse-w701ds-gas-turbine-generator-sets-127-8-mw-each-255-6-mw-to.html
-
-### Siemens SGT-800 gas turbines
-- Stock number: LKS-GT-02
-- Manufacturer: Siemens
-- Model: SGT-800
-- Output: 51.9 MW
-- Frequency: 50/60 Hz
-- Year: 2024
-- Condition: New
-- Status: offered, subject to prior sale
-- Price: on request
-- Page: https://lks360.com/units/gt-02-siemens-sgt-800-gas-turbines-51-9-mw.html
 
 ### Siemens SGT-800 combined cycle blocks
 - Stock number: LKS-GT-03
@@ -312,17 +300,6 @@ Page: https://lks360.com/steam-turbine-faq.html
 - Status: offered, subject to prior sale
 - Price: on request
 - Page: https://lks360.com/units/gt-19-ge-lm6000-pd-sprint-gas-turbine.html
-
-### GE LM2500 PC103B trailer-mounted gas turbines
-- Stock number: LKS-GT-20
-- Manufacturer: GE
-- Model: LM2500 PC103B
-- Frequency: 60 Hz
-- Scope: Trailer-mounted.
-- Region: Americas
-- Status: offered, subject to prior sale
-- Price: on request
-- Page: https://lks360.com/units/gt-20-ge-lm2500-pc103b-trailer-mounted-gas-turbines.html
 
 ### Solar Titan 250S mechanical drive gas turbine, unused
 - Stock number: LKS-GT-21
@@ -882,8 +859,8 @@ Page: https://lks360.com/steam-turbine-faq.html
 - Manufacturer: Kawasaki
 - Model: GPB-15
 - Output: 1.5 MW
-- Frequency: not stated
-- Fuel: not stated
+- Frequency: 50 Hz
+- Fuel: Natural gas
 - Year: 1997 (turbine replaced 2005)
 - Condition: Used, 74,569 h total, turbine replaced 2005, 12,172 h since replacement
 - Operating hours: approx. 75,000 h
@@ -898,7 +875,7 @@ Page: https://lks360.com/steam-turbine-faq.html
 
 ### Siemens SGT-800 (https://lks360.com/siemens-sgt-800-for-sale.html)
 Q: Where can I buy a used Siemens SGT-800?
-A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 2 used or surplus Siemens SGT-800 units for sale, stock numbers LKS-GT-02, LKS-GT-03, on behalf of their owners and subject to prior sale. Price on request; full data and inspection follow a letter of intent. The purchase contract is made directly between buyer and owner.
+A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 1 used or surplus Siemens SGT-800 unit for sale, stock number LKS-GT-03, on behalf of its owner and subject to prior sale. Price on request; full data and inspection follow a letter of intent. The purchase contract is made directly between buyer and owner.
 Q: What is the Siemens SGT-800?
 A: The Siemens SGT-800 is an industrial gas turbine by Siemens Energy. Output: up to 62 MW (simple cycle, 45 to 62 MW ratings). Typical applications: industrial power generation, oil and gas, combined cycle and cogeneration. Source: Siemens Energy, SGT-800 product page.
 Q: What is the Siemens SGT-800 used for?
@@ -946,7 +923,7 @@ A: Yes. After your letter of intent you receive the technical documents and can 
 
 ### GE LM2500 (https://lks360.com/ge-lm2500-for-sale.html)
 Q: Where can I buy a used GE LM2500?
-A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 2 used or surplus GE LM2500 units for sale, stock numbers LKS-GT-17, LKS-GT-20, on behalf of their owners and subject to prior sale. Price on request; full data and inspection follow a letter of intent. The GE LM2500 is an aeroderivative gas turbine developed from the CF6 aircraft engine.
+A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 1 used or surplus GE LM2500 unit for sale, stock number LKS-GT-17, on behalf of its owner and subject to prior sale. Price on request; full data and inspection follow a letter of intent. The GE LM2500 is an aeroderivative gas turbine developed from the CF6 aircraft engine.
 Q: What is the GE LM2500?
 A: The GE LM2500 is an aeroderivative gas turbine by GE Vernova. Output: about 37 MW simple cycle (LM2500XPRESS+ G4 34.5 MW, G5 36.3 MW net, 50 Hz). Typical applications: fast power and cycling, grid support, data centers, reserve power, CHP, industrial. Source: GE Vernova, LM2500 product page.
 Q: What is the GE LM2500 used for?
@@ -2220,7 +2197,6 @@ The gas turbine generator has to match the grid. A plant on a 60 Hz grid, as in 
 
  Stock numberUnitOutputFrequencyNote
 
- LKS-GT-02Siemens SGT-800 gas turbines51.9 MW50/60 HzNew, 2024
  LKS-GT-25Siemens SGT-700 gas turbine train with dual-pressure HRSG31.64 MW50 Hz2023; gas turbine train and HRSG, steam turbine not included
  LKS-GT-30GE Frame 9E PG9171E gas turbine126 MW50 Hz2009
  LKS-GT-362 x GE Frame 9E (9171) dual fuel gas turbines243 MW (two units combined)50 HzUsed, 2000, available for relocation
@@ -2263,7 +2239,7 @@ Yes. A plant on a 60 Hz grid, as in North America, needs a 60 Hz gas turbine gen
 
 ### Which gas turbines does LKS 360-SCHREINER LLC list for repowering projects?
 
-For 50 Hz and 60 Hz: LKS-GT-02 Siemens SGT-800 (new, 50/60 Hz). For 50 Hz: LKS-GT-25 Siemens SGT-700 gas turbine train with dual-pressure HRSG, steam turbine not included; LKS-GT-30 GE Frame 9E; LKS-GT-36 two GE Frame 9E units. Each unit is offered on behalf of its owner, price on request.
+For 50 Hz: LKS-GT-25 Siemens SGT-700 gas turbine train with dual-pressure HRSG, steam turbine not included; LKS-GT-30 GE Frame 9E; LKS-GT-36 two GE Frame 9E units. Each unit is offered on behalf of its owner, price on request.
 
 More: gas turbines for sale, steam turbines, condensing vs back pressure steam turbine, gas turbine FAQ, buyer guide.
 
@@ -2352,16 +2328,6 @@ Please confirm that the unit will not be delivered to a sanctioned country.
 
 ### Units listed for data center power
 
-Stock No. LKS-GT-02 · Gas turbine 
-
-### Siemens SGT-800 gas turbines
-
-51.9 MW50/60 Hz2024New
-
-Last confirmed 12 November 2026
-
-Price on requestDetailsRequest offerWhatsApp
-
 Stock No. LKS-GT-03 · Gas turbine Reserved
 
 ### Siemens SGT-800 combined cycle blocks
@@ -2409,16 +2375,6 @@ Stock No. LKS-GT-19 · Gas turbine
 60 HzAmericas
 
 Last confirmed 30 September 2026
-
-Price on requestDetailsRequest offerWhatsApp
-
-Stock No. LKS-GT-20 · Gas turbine 
-
-### GE LM2500 PC103B trailer-mounted gas turbines
-
-60 HzAmericas
-
-Last confirmed 16 August 2026
 
 Price on requestDetailsRequest offerWhatsApp
 

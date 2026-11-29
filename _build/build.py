@@ -8,7 +8,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import make_images
 
 ROOT = Path(__file__).resolve().parent.parent
-ALL_UNITS = json.loads((ROOT / "_build" / "units.json").read_text(encoding="utf-8"))
+_UNITS_FILE = ROOT / "_build" / "units.json"
+# units.json is internal (sources, contacts, hidden units) and never goes into git (.gitignore, F150 29.11.2026).
+# It lives only in the LIVE folder: Desktop/07_FIRMA-ADMIN/lks360com_website_LIVE/_build/units.json
+if not _UNITS_FILE.exists():
+    sys.exit("units.json missing: build only in Desktop/07_FIRMA-ADMIN/lks360com_website_LIVE (internal file, not in git)")
+ALL_UNITS = json.loads(_UNITS_FILE.read_text(encoding="utf-8"))
 # Sold units stay listed without any mark: they still bring inquiries (Lothar 02.11.2026). Only "hidden" units leave.
 UNITS = [u for u in ALL_UNITS if u.get("status") != "hidden"]
 OPEN_UNITS = UNITS
@@ -102,7 +107,7 @@ def slug(u):
 
 
 for u in UNITS:
-    u["slug"] = slug(u)
+    u["slug"] = u.get("slug_keep") or slug(u)  # slug_keep: bisherige Adresse behalten, wenn Daten korrigiert werden (26.11.2026)
     u["url"] = f"/units/{u['slug']}.html"
 
 

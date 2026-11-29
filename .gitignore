@@ -1,0 +1,3 @@
+# Internal data, never public (F150, 29.11.2026): sources, contacts, hidden units
+_build/units.json
+_build/__pycache__/
