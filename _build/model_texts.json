@@ -314,6 +314,40 @@
           "https://www.siemens-energy.com/global/en/home/products-services/product/sgt-800.html"
         ]
       ]
+    },
+    "buyer_guide": {
+      "title": "Buying a used Siemens SGT-800: what to check before an LOI",
+      "intro": "Lothar Schreiner, Managing Member of LKS 360-SCHREINER LLC, has worked in plant construction and turbomachinery for more than 35 years. When an owner offers an SGT-800, the stock number is only the start. These points decide whether a unit fits your site and what it takes to put it into service.",
+      "items": [
+        [
+          "Rating and upgrade history",
+          "Siemens Energy states ratings from 45 to 62 MW in simple cycle for the SGT-800. Ask which rating the unit has today and whether the owner fitted an upgrade after delivery. The rating sets the generator, the auxiliaries and the steam side of a combined cycle block."
+        ],
+        [
+          "Grid frequency",
+          "Siemens Energy offers the SGT-800 for 50 Hz and 60 Hz grids. Ask which frequency the generator and drive train of the unit were built for. If it is not yours, get the conversion scope as a separate quotation before you sign an LOI."
+        ],
+        [
+          "Fuel and combustion system",
+          "Siemens Energy lists natural gas, diesel and dual fuel, and states that its DLE combustion system can burn hydrogen blends of up to 75 vol%. What counts is the burner set fitted to the unit offered, checked against your fuel analysis."
+        ],
+        [
+          "Scope of a combined cycle block",
+          "Many SGT-800 units come with heat recovery steam generator and steam turbine. Get a written list: HRSG, steam turbine, condenser, stack, control system, transformers. Anything not on that list you pay for yourself."
+        ],
+        [
+          "Operating and preservation records",
+          "Ask for hours, starts and the date of the last combustion and hot gas path inspection. If a unit is offered as never fired, ask for the preservation records since delivery."
+        ]
+      ],
+      "ordered": true,
+      "close": "Ask for the price of a unit with its stock number. If it fits your site, the next step is your letter of intent (LOI). Unit data as provided by the owner, not verified by us; all units subject to prior sale.",
+      "sources": [
+        [
+          "Siemens Energy, SGT-800 product page",
+          "https://www.siemens-energy.com/global/en/home/products-services/product/sgt-800.html"
+        ]
+      ]
     }
   },
   "siemens-sgt-750-for-sale": {
@@ -1323,6 +1357,32 @@
         [
           "GE press release, 7 October 2010 (LM6000-PG and PH)",
           "https://www.geaerospace.com/news/press-releases/major-milestones-reached-newest-versions-ges-lm6000-aeroderivative-gas-turbines"
+        ]
+      ]
+    },
+    "buyer_guide": {
+      "title": "Buying a used GE LM6000: engine first, package second",
+      "intro": "Lothar Schreiner, Managing Member of LKS 360-SCHREINER LLC, has worked in plant construction and turbomachinery for more than 35 years. With an aeroderivative like the LM6000, the engine history matters as much as the package around it.",
+      "items": [
+        [
+          "The engine",
+          "Start with the version: PA, PC, PD or PF, with or without SPRINT spray intercooling. GE Vernova states 51.1 MW for the PC Sprint and 56.9 MW net for the PF+ Sprint in simple cycle, so the data sheet of the unit must name the version. Operators can remove and exchange the gas generator of an aeroderivative. Make sure the engine in the package is the one in the records, and ask for its overhaul history, including any lease or exchange engine."
+        ],
+        [
+          "The combustion system",
+          "A single annular combustor with water or steam injection, or DLE. Your emission limit decides which one you need, and changing the combustor is a project of its own."
+        ],
+        [
+          "The package",
+          "Enclosure, generator, controls, wiring harness, water injection or SPRINT skid, and for plants the HRSG. GE Vernova offers the LM6000 for 50 Hz and 60 Hz grids; ask which frequency the package was built for, because a change affects generator and drive train and needs a separate quotation. GE Vernova lists natural gas, LPG, ethanol, diesel and coke oven gas as fuels and describes the LM6000 as capable of 100 % hydrogen. Check which fuel system the owner installed on the unit offered."
+        ]
+      ],
+      "ordered": false,
+      "close": "Ask for the price of a unit with its stock number. If it fits your site, the next step is your letter of intent (LOI). Unit data as provided by the owner, not verified by us; all units subject to prior sale.",
+      "sources": [
+        [
+          "GE Vernova, LM6000 product page",
+          "https://www.gevernova.com/gas-power/products/gas-turbines/lm6000"
         ]
       ]
     }

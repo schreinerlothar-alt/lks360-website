@@ -733,6 +733,13 @@ def model_deep(t):
         rows = "".join(f"<tr><th>{e(k)}</th><td>{e(x)}</td></tr>" for k, x in v["rows"])
         src = ", ".join(f'<a href="{u}" rel="nofollow">{e(n)}</a>' for n, u in v["sources"])
         out += f'<section id="variants"><div class="wrap"><p class="kicker">Versions</p><h2>{e(v["title"])}</h2><p>{e(v["intro"])}</p><div class="tablewrap"><table class="spec">{rows}</table></div><p class="muted small">Manufacturer data for the model type, not the data of a specific unit offered. Sources: {src}.</p></div></section>'
+    g = t.get("buyer_guide")
+    if g:
+        # Buyer checklist per model, own text against "crawled - currently not indexed" (Lothar FREIGABE Modelltexte 29.11.2026).
+        tag = "ol" if g.get("ordered") else "ul"
+        li = "".join(f"<li><b>{e(h)}.</b> {e(x)}</li>" for h, x in g["items"])
+        src = ", ".join(f'<a href="{u}" rel="nofollow">{e(n)}</a>' for n, u in g["sources"])
+        out += f'<section class="soft" id="buyer-check"><div class="wrap"><p class="kicker">Buyer check</p><h2>{e(g["title"])}</h2><p>{e(g["intro"])}</p><{tag}>{li}</{tag}><p>{e(g["close"])}</p><p class="muted small">Manufacturer data for the model type, not the data of a specific unit offered. Sources: {src}.</p></div></section>'
     return out
 
 
