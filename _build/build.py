@@ -5,6 +5,24 @@ import json, re, html, datetime, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+# Windows: a scanner can lock a file for a moment right after it was written (OSError 22, 30.11.2026).
+# Retry each write a few times instead of aborting the build half way.
+import time as _time
+_orig_write_text = Path.write_text
+
+
+def _write_text_retry(self, *a, **k):
+    for _n in range(8):
+        try:
+            return _orig_write_text(self, *a, **k)
+        except OSError as _e:
+            if getattr(_e, "errno", None) not in (13, 22) or _n == 7:
+                raise
+            _time.sleep(0.25 * (_n + 1))
+
+
+Path.write_text = _write_text_retry
 import make_images
 
 ROOT = Path(__file__).resolve().parent.parent
