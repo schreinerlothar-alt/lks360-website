@@ -83,10 +83,10 @@ Q: How do I buy a used gas turbine safely?
 A: Send your requirement (output, frequency, fuel and timeline), compare offers by stock number, then sign a letter of intent to receive full data and inspect the unit. Sign the purchase contract directly with the owner and pay through escrow or a letter of credit, never in advance to an intermediary.
 Page: https://lks360.com/buying-used-gas-turbines.html
 Q: How can I sell my used turbine or generator set?
-A: Give one broker an exclusive sales mandate for a limited time at your net price, so the unit is offered once, at one price, with one data set. LKS 360-SCHREINER LLC presents the unit to screened buyers, never discloses your name, shares the site only after a letter of intent and charges no upfront fee.
+A: Give one broker an exclusive sales mandate for a limited time at your net price, so the unit is offered once, at one price, with one data set. LKS 360-SCHREINER LLC presents the unit to screened buyers, never discloses your name and charges no upfront fee.
 Page: https://lks360.com/sell.html
 Q: How does LKS 360-SCHREINER LLC work?
-A: LKS 360-SCHREINER LLC lists each unit on behalf of its owner, sends buyers an offer with the owner's conditions, releases full data and inspection after a letter of intent and lets buyer and owner sign the purchase contract directly. The commission is agreed in writing; purchase payments never pass through the accounts of LKS 360-SCHREINER LLC.
+A: LKS 360-SCHREINER LLC lists each unit on behalf of its owner, sends buyers an offer with the owner's conditions, passes each letter of intent to the owner and lets buyer and owner sign the purchase contract directly. The commission is agreed in writing; purchase payments never pass through the accounts of LKS 360-SCHREINER LLC.
 Page: https://lks360.com/how-we-work.html
 Q: What do the common terms in used turbine trading mean?
 A: This glossary defines the terms used when buying and selling used gas turbines, steam turbines and generator sets, such as LOI, proof of funds, escrow, aeroderivative, heavy duty, combined cycle, DLE and HRSG, in one or two plain sentences each.
@@ -1286,7 +1286,7 @@ A: W701 and W501 are heavy duty gas turbines from the Westinghouse fleet, which 
 Q: What is the difference between the W701 and the W501?
 A: The W701 series is built for 50 Hz grids and the W501 series for 60 Hz grids. Both come from the Westinghouse heavy duty fleet.
 Q: Who services W701 and W501 gas turbines today?
-A: Siemens Energy and independent service providers support the fleet. The service history of the specific unit is part of the documents released after a letter of intent.
+A: Siemens Energy and independent service providers support the fleet. The service history of the specific unit is released only by its owner.
 Q: Which frequency does a W701 or W501 run at?
 A: The W701 is the 50 Hz series and the W501 the 60 Hz series; according to Wikipedia the W701 is a 50 Hz scaled version of the 60 Hz W501.
 Q: What does a used Siemens Westinghouse W701 and W501 cost?
@@ -1618,7 +1618,7 @@ A: Yes. After your letter of intent you receive the technical documents and can 
 
 How We Work | Turbine Brokerage Process and FAQ | LKS 360-SCHREINER LLC
 
-How does LKS 360-SCHREINER LLC work? LKS 360-SCHREINER LLC lists each unit on behalf of its owner, sends buyers an offer with the owner's conditions, releases full data and inspection after a letter of intent and lets buyer and owner sign the purchase contract directly. The commission is agreed in writing; purchase payments never pass through the accounts of LKS 360-SCHREINER LLC.
+How does LKS 360-SCHREINER LLC work? LKS 360-SCHREINER LLC lists each unit on behalf of its owner, sends buyers an offer with the owner's conditions, passes each letter of intent to the owner and lets buyer and owner sign the purchase contract directly. The commission is agreed in writing; purchase payments never pass through the accounts of LKS 360-SCHREINER LLC.
 
 How we work
 
@@ -1781,11 +1781,11 @@ Model and output, operating hours and starts since new and since the last overha
 
 ### Which documents should a buyer ask for?
 
-Operating hours and starts, the maintenance and overhaul history, recent borescope or inspection reports, preservation records for stored units, the scope of supply list and generator data. Full documents are normally released after a letter of intent.
+Operating hours and starts, the maintenance and overhaul history, recent borescope or inspection reports, preservation records for stored units, the scope of supply list and generator data. Which documents are released, and when, is decided by the owner.
 
 ### What is an LOI in an equipment purchase?
 
-A letter of intent is a written statement from the buyer that names the unit, the price offered and the intended payment route and confirms that the unit will not be delivered to a sanctioned country. It is the step that releases full data and inspection. See the LOI step in the buyer guide.
+A letter of intent is a written statement from the buyer that names the unit, the price offered and the intended payment route and confirms that the unit will not be delivered to a sanctioned country. Your LOI goes to the owner, who decides on the next steps. See the LOI step in the buyer guide.
 
 ### What is proof of funds (POF)?
 
@@ -1863,7 +1863,7 @@ A package of steam turbine, gearbox where needed, generator, lube oil system and
 
 ### Which documents should a buyer ask for?
 
-Heat balance and design steam data, operating hours and starts, the overhaul and inspection history, rotor and blade inspection reports, preservation records for stored units, the scope of supply list and generator data. Full documents are normally released after a letter of intent.
+Heat balance and design steam data, operating hours and starts, the overhaul and inspection history, rotor and blade inspection reports, preservation records for stored units, the scope of supply list and generator data. Which documents are released, and when, is decided by the owner.
 
 ### Is a used steam turbine worth it compared with a new one?
 
@@ -1927,7 +1927,7 @@ Common makes are Caterpillar, Cummins, MTU (Rolls Royce Power Systems), Wartsila
 
 ### Which documents should a buyer ask for?
 
-Running hours, the overhaul history with dates and hours, oil analysis reports, load test records, the scope of supply (engine, generator, switchgear, radiators, controls, container) and the generator data. Full documents are normally released after a letter of intent.
+Running hours, the overhaul history with dates and hours, oil analysis reports, load test records, the scope of supply (engine, generator, switchgear, radiators, controls, container) and the generator data. Which documents are released, and when, is decided by the owner.
 
 ### What determines the price of a used generator set?
 
@@ -2001,7 +2001,7 @@ What do the common terms in used turbine trading mean? This glossary defines the
  Power barge
  A floating power plant on a barge or ship hull, often with gas turbines or engines, that can be moved to a new site.
  LOI
- Letter of intent. A written statement by the buyer naming the unit, offered price and payment route and confirming that the unit will not be delivered to a sanctioned country. It releases full data and inspection.
+ Letter of intent. A written statement by the buyer naming the unit, offered price and payment route and confirming that the unit will not be delivered to a sanctioned country. It goes to the owner, who decides on the next steps.
  POF
  Proof of funds. A bank letter confirming that the buyer can pay the purchase price.
  NCNDA
@@ -2068,7 +2068,7 @@ Payment and handover. The purchase price is paid through an escrow agent or an i
 
 ### Which data does a buyer need first?
 
-Model, output, year, operating hours since new and since the last overhaul, frequency, fuel, condition, scope of supply and the region of the site. Serial numbers and the exact site follow after a letter of intent.
+Model, output, year, operating hours since new and since the last overhaul, frequency, fuel, condition, scope of supply and the region of the site. Serial numbers and the exact site are released only by the owner.
 
 ### Should I give my turbine to several brokers?
 
@@ -2554,7 +2554,7 @@ For equipment owners
 
 Gas turbines, steam turbines, generator sets and complete plants. We present your unit to buyers with its technical data. Your name and site stay confidential.
 
-How can I sell my used turbine or generator set? Give one broker an exclusive sales mandate for a limited time at your net price, so the unit is offered once, at one price, with one data set. LKS 360-SCHREINER LLC presents the unit to screened buyers, never discloses your name, shares the site only after a letter of intent and charges no upfront fee.
+How can I sell my used turbine or generator set? Give one broker an exclusive sales mandate for a limited time at your net price, so the unit is offered once, at one price, with one data set. LKS 360-SCHREINER LLC presents the unit to screened buyers, never discloses your name and charges no upfront fee.
 
 How it works for owners
 

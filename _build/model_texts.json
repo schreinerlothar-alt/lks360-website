@@ -217,7 +217,41 @@
         "What is the difference between the SGT-700 and the SGT-800?",
         "Both are Siemens Energy industrial gas turbines. The SGT-800 has the higher output. See the comparison page SGT-800 vs SGT-700 for manufacturer data side by side."
       ]
-    ]
+    ],
+    "buyer_guide": {
+      "title": "Buying a used Siemens SGT-700: what to check and why",
+      "intro": "Five checks, each with the reason it matters for your project.",
+      "items": [
+        [
+          "Rating",
+          "Siemens Energy states 32.6 to 35.2 MW(e) gross in simple cycle. The rating sets generator and auxiliaries."
+        ],
+        [
+          "50 Hz or 60 Hz build",
+          "Siemens Energy offers both. If the unit is not built for your grid, price the conversion separately before you sign an LOI."
+        ],
+        [
+          "Fuel system",
+          "Siemens Energy lists natural gas, liquid fuel and dual fuel. The system fitted must match your fuel analysis."
+        ],
+        [
+          "Combined cycle scope",
+          "If HRSG or steam turbine are offered, get a written list of what is included."
+        ],
+        [
+          "Hours, starts, last inspection",
+          "As stated by the owner. They are the basis for judging the remaining life."
+        ]
+      ],
+      "ordered": true,
+      "close": "Ask for the price of a unit with its stock number. If it fits your site, the next step is your letter of intent (LOI). Unit data as provided by the owner or the owner's representative, not verified by us; all units subject to prior sale.",
+      "sources": [
+        [
+          "Siemens Energy, SGT-700 product page",
+          "https://www.siemens-energy.com/global/en/home/products-services/product/sgt-700.html"
+        ]
+      ]
+    }
   },
   "siemens-sgt-800-for-sale": {
     "intro": "The SGT-800 is a Siemens Energy industrial gas turbine at the top of the industrial output range. It goes back to the GTX100 and is often installed in combined cycle and cogeneration plants.",
@@ -428,7 +462,7 @@
       ],
       [
         "Who services W701 and W501 gas turbines today?",
-        "Siemens Energy and independent service providers support the fleet. The service history of the specific unit is part of the documents released after a letter of intent."
+        "Siemens Energy and independent service providers support the fleet. The service history of the specific unit is released only by its owner."
       ],
       [
         "Which frequency does a W701 or W501 run at?",
@@ -599,6 +633,33 @@
           "https://www.ccj-online.com/3q-2012/special-report-the-venerable-frame-5-gas-turbine/"
         ]
       ]
+    },
+    "buyer_guide": {
+      "title": "Buying a used GE Frame 5: age and design first",
+      "intro": "Frame 5 units span decades. The trade journal Combined Cycle Journal reports well over 3,000 units built, about 85% of them single shaft MS5001, with outputs from 13.3 MW (early MS5001D) to 21 MW (MS5001N) in the installations the journal cites.",
+      "items": [
+        [
+          "Model letter, shafts and year",
+          "Start with these three facts from the data sheet. They decide output, parts and service."
+        ],
+        [
+          "Frequency",
+          "50 Hz and 60 Hz builds exist. Ask which frequency the generator of the unit offered was built for."
+        ],
+        [
+          "Fuel system and overhaul history",
+          "Ask which fuel the unit burns today and when the last major overhaul was done."
+        ]
+      ],
+      "ordered": false,
+      "close": "Ask for the price of a unit with its stock number. If it fits your site, the next step is your letter of intent (LOI). Unit data as provided by the owner or the owner's representative, not verified by us; all units subject to prior sale.",
+      "sources": [
+        [
+          "Combined Cycle Journal (trade journal), Special report: The venerable Frame 5 gas turbine",
+          "https://www.ccj-online.com/3q-2012/special-report-the-venerable-frame-5-gas-turbine/"
+        ]
+      ],
+      "source_note": "Trade journal data for the model type, not manufacturer data and not the data of a specific unit offered."
     }
   },
   "ge-frame-6b-for-sale": {
@@ -696,6 +757,32 @@
           "Over 1,200 units installed since 1978 (GE Vernova)."
         ]
       ],
+      "sources": [
+        [
+          "GE Vernova, 6B product page",
+          "https://www.gevernova.com/gas-power/products/gas-turbines/6b"
+        ]
+      ]
+    },
+    "buyer_guide": {
+      "title": "Buying a used GE Frame 6B: plant, fuel, site",
+      "intro": "GE Vernova lists the 6B at 45 MW in simple cycle (ISO, natural gas), for 50 Hz and 60 Hz, with over 1,200 units installed since 1978. That fleet size is why parts and service matter for every used unit.",
+      "items": [
+        [
+          "Plant",
+          "Ask for the rating today, any upgrades, and whether generator and controls are original."
+        ],
+        [
+          "Fuel",
+          "GE Vernova names gas or distillate liquids, heavy oils and naphtha. Check the combustion system fitted to the unit against your fuel."
+        ],
+        [
+          "Site",
+          "Refineries, LNG, CHP, industrial power and island mode are typical uses. Tell us your output, frequency and fuel."
+        ]
+      ],
+      "ordered": false,
+      "close": "Ask for the price of a unit with its stock number. If it fits your site, the next step is your letter of intent (LOI). Unit data as provided by the owner or the owner's representative, not verified by us; all units subject to prior sale.",
       "sources": [
         [
           "GE Vernova, 6B product page",
@@ -1126,6 +1213,32 @@
           "https://www.gevernova.com/gas-power/products/gas-turbines/lm2500"
         ]
       ]
+    },
+    "buyer_guide": {
+      "title": "Buying a used GE LM2500: three checks that decide the deal",
+      "intro": "An LM2500 offer can mean very different machines. Three checks sort them out before you spend time on a unit.",
+      "items": [
+        [
+          "Generation",
+          "GE Vernova states about 37 MW in simple cycle for current new LM2500 models, with the LM2500XPRESS+ at 34.5 MW (G4) and 36.3 MW net (G5) at 50 Hz. Older units deliver less, so the data sheet must name the model and generation."
+        ],
+        [
+          "Grid and fuel",
+          "GE Vernova offers 50 Hz and 60 Hz options and lists dual fuel gas and diesel, plus naphtha, LPG, ethane, ethanol, biodiesel and hydrogen blends. Ask which fuel system the unit offered actually has."
+        ],
+        [
+          "Scope of supply",
+          "Enclosure, generator, controls and auxiliaries decide what it costs to put the unit into service. Get the scope in writing."
+        ]
+      ],
+      "ordered": true,
+      "close": "Ask for the price of a unit with its stock number. If it fits your site, the next step is your letter of intent (LOI). Unit data as provided by the owner or the owner's representative, not verified by us; all units subject to prior sale.",
+      "sources": [
+        [
+          "GE Vernova, LM2500 product page",
+          "https://www.gevernova.com/gas-power/products/gas-turbines/lm2500"
+        ]
+      ]
     }
   },
   "ge-tm2500-for-sale": {
@@ -1237,6 +1350,36 @@
           "GE press release, 2 December 2008 (TM2500+)",
           "https://www.geaerospace.com/news/press-releases/ge-energy-launches-new-upgrade-its-mobile-power-unit"
         ],
+        [
+          "GE Vernova, TM2500 product page",
+          "https://www.gevernova.com/gas-power/products/gas-turbines/tm2500"
+        ]
+      ]
+    },
+    "buyer_guide": {
+      "title": "Buying a used GE TM2500: four checks before an LOI",
+      "intro": "The TM2500 is a trailer mounted gas turbine generator set. GE Vernova states 34.5 MW net (DLE) and 34.6 MW net (SAC) at 50 Hz.",
+      "items": [
+        [
+          "Trailers",
+          "How many trailers come with the unit, and in what condition."
+        ],
+        [
+          "Combustor",
+          "DLE or SAC, checked against your emission limits."
+        ],
+        [
+          "Fuel system",
+          "GE Vernova lists gas, LPG and distillate liquid fuel. Ask which system the unit offered has."
+        ],
+        [
+          "Engine records",
+          "Engine hours, starts and overhaul history as stated by the owner."
+        ]
+      ],
+      "ordered": false,
+      "close": "Ask for the price of a unit with its stock number. If it fits your site, the next step is your letter of intent (LOI). Unit data as provided by the owner or the owner's representative, not verified by us; all units subject to prior sale.",
+      "sources": [
         [
           "GE Vernova, TM2500 product page",
           "https://www.gevernova.com/gas-power/products/gas-turbines/tm2500"
@@ -1569,6 +1712,32 @@
           "Up to 7,100 rpm (Siemens Energy)."
         ]
       ],
+      "sources": [
+        [
+          "Siemens Energy, Industrial steam turbines",
+          "https://www.siemens-energy.com/global/en/home/products-services/product/industrial-steam-turbines.html"
+        ]
+      ]
+    },
+    "buyer_guide": {
+      "title": "Buying a used Siemens SST-400: start with your steam",
+      "intro": "Siemens Energy lists the SST-400 up to 65 MW, geared or direct drive to 50 Hz and 60 Hz generators, at speeds up to 7,100 rpm. A steam turbine only fits if it fits your steam.",
+      "items": [
+        [
+          "Your steam data",
+          "Give pressure, temperature and flow, and say whether you need extraction or back pressure."
+        ],
+        [
+          "Drive",
+          "Gearbox or direct drive, and the speed of the unit offered."
+        ],
+        [
+          "Generator and condenser",
+          "Generator frequency, and whether the condenser is part of the scope."
+        ]
+      ],
+      "ordered": true,
+      "close": "Ask for the price of a unit with its stock number. If it fits your site, the next step is your letter of intent (LOI). Unit data as provided by the owner or the owner's representative, not verified by us; all units subject to prior sale.",
       "sources": [
         [
           "Siemens Energy, Industrial steam turbines",

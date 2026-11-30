@@ -763,7 +763,7 @@ def model_deep(t):
         tag = "ol" if g.get("ordered") else "ul"
         li = "".join(f"<li><b>{e(h)}.</b> {e(x)}</li>" for h, x in g["items"])
         src = ", ".join(f'<a href="{u}" rel="nofollow">{e(n)}</a>' for n, u in g["sources"])
-        out += f'<section class="soft" id="buyer-check"><div class="wrap"><p class="kicker">Buyer check</p><h2>{e(g["title"])}</h2><p>{e(g["intro"])}</p><{tag}>{li}</{tag}><p>{e(g["close"])}</p><p class="muted small">Manufacturer data for the model type, not the data of a specific unit offered. Sources: {src}.</p></div></section>'
+        out += f'<section class="soft" id="buyer-check"><div class="wrap"><p class="kicker">Buyer check</p><h2>{e(g["title"])}</h2><p>{e(g["intro"])}</p><{tag}>{li}</{tag}><p>{e(g["close"])}</p><p class="muted small">{e(g.get("source_note", "Manufacturer data for the model type, not the data of a specific unit offered."))} Sources: {src}.</p></div></section>'
     return out
 
 
