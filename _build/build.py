@@ -1232,6 +1232,19 @@ for _cat, (_s, _pl, _url) in CATS.items():
     else:
         _tx = re.sub(r'(<h2>[^<]*</h2>\s*<p class="lead">.*?</p>)', lambda _m: _m.group(1) + "\n  " + _line, _tx, count=1, flags=re.S)
     _f.write_text(_tx, encoding="utf-8", newline="\n")
+# home page: model guide lines from MODELS, all model pages linked (Lothar 30.11.2026, Sichtbarkeit 1)
+_hp = ROOT / "index.html"
+_ht = _hp.read_text(encoding="utf-8")
+_lab = {"gas": "Gas turbines", "steam": "Steam turbines", "genset": "Generator sets"}
+_lines = []
+for _cat in ("gas", "steam", "genset"):
+    _ms = [m for m in MODELS if (m[4] if len(m) > 4 else "gas") == _cat]
+    if _ms:
+        _lines.append(f'<p class="modellinks">{_lab[_cat]}: ' + " · ".join(f'<a href="/{m[0]}.html">{m[1]}</a>' for m in _ms) + "</p>")
+_ht2 = re.sub(r'(<h3[^>]*>Model guides with units for sale</h3>\s*)(?:<p class="modellinks">.*?</p>\s*)+',
+              lambda _m: _m.group(1) + "\n  ".join(_lines) + "\n  ", _ht, count=1, flags=re.S)
+if _ht2 != _ht:
+    _hp.write_text(_ht2, encoding="utf-8", newline="\n")
 for m in MODELS:
     (ROOT / f"{m[0]}.html").write_text(model_page(*m), encoding="utf-8", newline="\n")
 (ROOT / f"{HZ_SLUG}.html").write_text(hz_page(), encoding="utf-8", newline="\n")
