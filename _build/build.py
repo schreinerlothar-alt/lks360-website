@@ -8,11 +8,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import make_images
 
 ROOT = Path(__file__).resolve().parent.parent
-_UNITS_FILE = ROOT / "_build" / "units.json"
-# units.json is internal (sources, contacts, hidden units) and never goes into git (.gitignore, F150 29.11.2026).
-# It lives only in the LIVE folder: Desktop/07_FIRMA-ADMIN/lks360com_website_LIVE/_build/units.json
+import os
+# units.json is internal (sources, contacts, hidden units): outside the repo and outside the cloud (F150, 30.11.2026).
+_UNITS_FILE = Path(os.environ.get("LKS_UNITS", r"C:\Users\Lothar\LKS_vertraulich\Daten\units.json"))
 if not _UNITS_FILE.exists():
-    sys.exit("units.json missing: build only in Desktop/07_FIRMA-ADMIN/lks360com_website_LIVE (internal file, not in git)")
+    sys.exit(f"units.json missing at {_UNITS_FILE} (internal file, not in git; set LKS_UNITS)")
 ALL_UNITS = json.loads(_UNITS_FILE.read_text(encoding="utf-8"))
 # Sold units stay listed without any mark: they still bring inquiries (Lothar 02.11.2026). Only "hidden" units leave.
 UNITS = [u for u in ALL_UNITS if u.get("status") != "hidden"]
