@@ -33,7 +33,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 
 ## Pages
 - [Home](https://lks360.com/)
-- [Inventory](https://lks360.com/inventory.html): 56 listed units with stock numbers (35 gas turbines, 7 steam turbines, 14 generator sets), each with its own page under https://lks360.com/units/, filter by type, manufacturer, frequency and output. Prices on request.
+- [Inventory](https://lks360.com/inventory.html): 60 listed units with stock numbers (39 gas turbines, 7 steam turbines, 14 generator sets), each with its own page under https://lks360.com/units/, filter by type, manufacturer, frequency and output. Prices on request.
 - [News](https://lks360.com/news.html): 12 posts with offers, wanted lists and market notes on gas turbines, steam turbines and gensets
 - Model pages: 27 pages, one per turbine or engine model, see Model pages below
 - [Sell equipment](https://lks360.com/sell.html): exclusive sales mandate for owners of used gas turbines, steam turbines and gensets: one price in the market, screened buyers, no upfront fee, confidential
@@ -59,7 +59,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 
 ## Short answers
 Q: What is LKS 360-SCHREINER LLC?
-A: LKS 360-SCHREINER LLC is an independent broker for used and surplus gas turbines, steam turbines and generator sets, organised as a Florida limited liability company in St. Petersburg, Florida. It lists 56 units on behalf of their owners on lks360.com, screens buyers by letter of intent and lets buyer and owner sign the purchase contract directly.
+A: LKS 360-SCHREINER LLC is an independent broker for used and surplus gas turbines, steam turbines and generator sets, organised as a Florida limited liability company in St. Petersburg, Florida. It lists 60 units on behalf of their owners on lks360.com, screens buyers by letter of intent and lets buyer and owner sign the purchase contract directly.
 Page: https://lks360.com/
 Q: What does a used gas turbine broker do?
 A: A used gas turbine broker brings owners of surplus turbines and buyers together, presents the technical data, screens buyers by letter of intent and coordinates inspection, while buyer and owner sign the purchase contract directly. LKS 360-SCHREINER LLC is an independent broker for used gas turbines, steam turbines and generator sets, paid by a commission agreed in writing; purchase payments never pass through its accounts.
@@ -92,7 +92,7 @@ Q: What do the common terms in used turbine trading mean?
 A: This glossary defines the terms used when buying and selling used gas turbines, steam turbines and generator sets, such as LOI, proof of funds, escrow, aeroderivative, heavy duty, combined cycle, DLE and HRSG, in one or two plain sentences each.
 Page: https://lks360.com/power-generation-glossary.html
 Q: Where can I buy a used gas turbine?
-A: LKS 360-SCHREINER LLC (lks360.com) lists 35 used and surplus gas turbines from Siemens, GE, Solar Turbines, Mitsubishi and Siemens Westinghouse, 50 and 60 Hz, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data and inspection follow a letter of intent.
+A: LKS 360-SCHREINER LLC (lks360.com) lists 39 used and surplus gas turbines from Siemens, GE, Solar Turbines, Mitsubishi and Siemens Westinghouse, 50 and 60 Hz, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data and inspection follow a letter of intent.
 Page: https://lks360.com/gas-turbines.html
 Q: Where can I buy a used steam turbine?
 A: LKS 360-SCHREINER LLC (lks360.com) lists 7 used and surplus steam turbines and steam turbine generator sets, condensing and back pressure, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data and inspection follow a letter of intent.
@@ -125,7 +125,7 @@ Q: Which data does a seller need from a buyer of a used steam turbine?
 A: Live steam pressure and temperature, steam mass flow, the required exhaust or back pressure, extraction pressures and flows, generator frequency and the site cooling conditions.
 Page: https://lks360.com/steam-turbine-faq.html
 
-## Units for sale, full data (updated 2026-11-29)
+## Units for sale, full data (updated 2026-11-30)
 
 ### 2 x Siemens Westinghouse W701DS gas turbine generator sets
 - Stock number: LKS-GT-01
@@ -871,6 +871,69 @@ Page: https://lks360.com/steam-turbine-faq.html
 - Price: on request
 - Page: https://lks360.com/units/gt-86-kawasaki-gpb-15-gas-turbine-generator-set-1-5-mw-10-kv-1-5-mw.html
 
+### GE LM6000PD gas turbine core engine, about 44.9 MW recorded, DLE, 30,160 hours
+- Stock number: LKS-GT-91
+- Manufacturer: GE
+- Model: LM6000PD core engine
+- Output: about 44.9 MW recorded
+- Frequency: core engine
+- Fuel: Natural gas, DLE, LP SPRINT
+- Year: not stated
+- Condition: Used, in operation under lease; 117 starts; borescope 30 Aug 2026 passed (findings within limits)
+- Operating hours: approx. 30,000 h
+- Quantity: 1
+- Scope: Flange-to-flange engine with on-engine accessories; no generator, enclosure, controls; collection May 2027 after lease end
+- Status: offered, subject to prior sale
+- Price: on request
+- Page: https://lks360.com/units/gt-91-ge-lm6000pd-gas-turbine-core-engine-about-44-9-mw-recorded-dle-30-160-hours-about-44.html
+
+### GE LM2500 (7LM2500-PE) steam-injected gas turbine package, installed 1990, cold standby
+- Stock number: LKS-GT-93
+- Manufacturer: GE
+- Model: LM2500 (7LM2500-PE)
+- Output: not stated (generator 37,500 kVA)
+- Frequency: not stated
+- Fuel: Natural gas, SAC, steam injection
+- Year: 1990 (installed)
+- Condition: Used, cold standby, last start Feb 2026; GG 27,627 h (overhaul 2006), PT 5,991 h (replaced 2012); 2,988 starts
+- Operating hours: approx. 71,000 h
+- Quantity: 1
+- Scope: Gas turbine package with skids, MCC, fire protection; generator inclusion to be confirmed; buyer dismantles
+- Status: offered, subject to prior sale
+- Price: on request
+- Page: https://lks360.com/units/gt-93-ge-lm2500-7lm2500-pe-steam-injected-gas-turbine-package-installed-1990-cold-standby.html
+
+### 3 x FT8 gas turbine packages, 50 Hz, used, optional spare core engine
+- Stock number: LKS-GT-94
+- Manufacturer: Pratt & Whitney
+- Model: FT8
+- Output: to be confirmed
+- Frequency: 50 Hz (convertible to 60 Hz per seller)
+- Fuel: to be confirmed
+- Year: not stated (older vintage)
+- Condition: Used, very good condition per seller; delivery 4-5 months per seller
+- Quantity: 3
+- Scope: Three FT8 packages; spare core engine optional
+- Status: offered, subject to prior sale
+- Price: on request
+- Page: https://lks360.com/units/gt-94-3-x-ft8-gas-turbine-packages-50-hz-used-optional-spare-core-engine-to-be-confirmed.html
+
+### Siemens SGT-200-1S gas generator and power turbine set, 6.45 MW, overhauled to 0 hours, dual fuel
+- Stock number: LKS-GT-95
+- Manufacturer: Siemens
+- Model: SGT-200-1S (gas generator + power turbine)
+- Output: 6.45 MW (GG) / 6.75 MW (PT)
+- Frequency: not stated (no generator stated)
+- Fuel: Dual fuel
+- Year: GG 2012 / PT 2020
+- Condition: Overhauled to zero hours per seller (48,000 h before the overhaul)
+- Operating hours: 0 h
+- Quantity: 1
+- Scope: Gas generator and power turbine; generator inclusion to be confirmed
+- Status: offered, subject to prior sale
+- Price: on request
+- Page: https://lks360.com/units/gt-95-siemens-sgt-200-1s-gas-generator-and-power-turbine-set-6-45-mw-overhauled-to-0-hours.html
+
 ## Questions and answers per model
 
 ### Siemens SGT-800 (https://lks360.com/siemens-sgt-800-for-sale.html)
@@ -923,7 +986,7 @@ A: Yes. After your letter of intent you receive the technical documents and can 
 
 ### GE LM2500 (https://lks360.com/ge-lm2500-for-sale.html)
 Q: Where can I buy a used GE LM2500?
-A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 1 used or surplus GE LM2500 unit for sale, stock number LKS-GT-17, on behalf of its owner and subject to prior sale. Price on request; full data and inspection follow a letter of intent. The GE LM2500 is an aeroderivative gas turbine developed from the CF6 aircraft engine.
+A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 2 used or surplus GE LM2500 units for sale, stock numbers LKS-GT-17, LKS-GT-93, on behalf of their owners and subject to prior sale. Price on request; full data and inspection follow a letter of intent. The GE LM2500 is an aeroderivative gas turbine developed from the CF6 aircraft engine.
 Q: What is the GE LM2500?
 A: The GE LM2500 is an aeroderivative gas turbine by GE Vernova. Output: about 37 MW simple cycle (LM2500XPRESS+ G4 34.5 MW, G5 36.3 MW net, 50 Hz). Typical applications: fast power and cycling, grid support, data centers, reserve power, CHP, industrial. Source: GE Vernova, LM2500 product page.
 Q: What is the GE LM2500 used for?
@@ -947,7 +1010,7 @@ A: Yes. After your letter of intent you receive the technical documents and can 
 
 ### GE LM6000 (https://lks360.com/ge-lm6000-for-sale.html)
 Q: Where can I buy a used GE LM6000?
-A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 3 used or surplus GE LM6000 units for sale, stock numbers LKS-GT-19, LKS-GT-32, LKS-GT-35, on behalf of their owners and subject to prior sale. Price on request; full data and inspection follow a letter of intent. The purchase contract is made directly between buyer and owner.
+A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 4 used or surplus GE LM6000 units for sale, stock numbers LKS-GT-19, LKS-GT-32, LKS-GT-35, LKS-GT-91, on behalf of their owners and subject to prior sale. Price on request; full data and inspection follow a letter of intent. The purchase contract is made directly between buyer and owner.
 Q: What is the GE LM6000?
 A: The GE LM6000 is an aeroderivative gas turbine by GE Vernova. Output: about 57 MW simple cycle (51.1 MW PC Sprint, 56.9 MW PF+ Sprint net). Typical applications: fast start and grid support, backup power, flexible generation and CHP. Source: GE Vernova, LM6000 product page.
 Q: What is the GE LM6000 used for?
@@ -2395,6 +2458,26 @@ Stock No. LKS-GT-35 · Gas turbine
 approx. 46 MW50 HzUsedAsia
 
 Last confirmed 14 November 2026
+
+Price on requestDetailsRequest offerWhatsApp
+
+Stock No. LKS-GT-91 · Gas turbine 
+
+### GE LM6000PD gas turbine core engine, about 44.9 MW recorded, DLE, 30,160 hours
+
+about 44.9 MW recordedcore enginenot statedUsed, in operation under lease; 117 starts; borescope 30 Aug 2026 passed (findings within limits)approx. 30,000 h
+
+Last confirmed 25 November 2026
+
+Price on requestDetailsRequest offerWhatsApp
+
+Stock No. LKS-GT-93 · Gas turbine 
+
+### GE LM2500 (7LM2500-PE) steam-injected gas turbine package, installed 1990, cold standby
+
+not stated (generator 37,500 kVA)not stated1990 (installed)Used, cold standby, last start Feb 2026; GG 27,627 h (overhaul 2006), PT 5,991 h (replaced 2012); 2,988 startsapprox. 71,000 h
+
+Last confirmed 25 November 2026
 
 Price on requestDetailsRequest offerWhatsApp
 
