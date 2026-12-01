@@ -220,8 +220,9 @@ def photos_html(u):
 
 def mailto(u):
     from urllib.parse import quote
-    subj = f"Request LKS-{u['id']}: {u['name']}"
-    body = (f"Stock No.: LKS-{u['id']}\nUnit: {u['name']}\n\nName:\nPhone:\nNumber of units:\nTimeline:\n\n"
+    subj = f"Request LKS-{u['id']}: {u['make']} {u['model']}"
+    # Stock number and unit name already stand in the subject; the body keeps only the questions (inventory page < 150 KB, 01.12.2026).
+    body = ("Name:\nPhone:\nNumber of units:\nTimeline:\n\n"
             "Please confirm that the unit will not be delivered to a sanctioned country. Confirmed: \n")
     return f"mailto:{MAIL}?subject={quote(subj)}&body={quote(body)}"
 
