@@ -195,7 +195,7 @@ def row(u):
     <p class="chips">{chips(u)}</p>
     <p class="confirmed">{confirmed(u)}</p>
   </div>
-  <div class="uact"><p class="price">Price on request</p><a class="btn sm" href="{u['url']}">Details</a><a class="btn sm ghost" href="{mailto(u)}">Request offer</a><a class="btn sm wa" href="{wa_link(u)}">WhatsApp</a></div>
+  <div class="uact"><p class="price">Price on request</p><a class="btn sm" href="{u['url']}">Details</a><a class="btn sm ghost" href="{mailto_card(u)}">Request offer</a><a class="btn sm wa" href="{wa_link_card(u)}">WhatsApp</a></div>
 </article>"""
 
 
@@ -216,6 +216,18 @@ def photos_html(u):
         figs = "".join(f'<a href="/img/units/{x[0]}"><img src="/img/units/{x[0]}" alt="{e(x[1])}, example image, not the offered unit" loading="lazy"></a>' for x in exs)
         out += f'<div class="ugallery">{figs}</div><p class="muted small">Example images: {e(exs[0][1])}. They show the same type from an earlier offer, not the offered unit. Photos of the offered unit are released only by the owner.</p>'
     return out
+
+
+def mailto_card(u):
+    # Inventory cards: subject only (stock number); the full request form stays on the unit page (inventory < 150 KB, 02.12.2026).
+    from urllib.parse import quote
+    return f"mailto:{MAIL}?subject={quote('Request LKS-' + u['id'])}"
+
+
+def wa_link_card(u):
+    from urllib.parse import quote
+    msg = f"Hello Lothar, I am interested in LKS-{u['id']}. Please send me the price. I confirm that the unit will not be delivered to a sanctioned country."
+    return f"{WA}?text={quote(msg)}"
 
 
 def mailto(u):
