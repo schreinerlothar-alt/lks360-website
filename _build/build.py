@@ -211,10 +211,10 @@ def photos_html(u):
     out = ""
     if ps:
         figs = "".join(f'<a href="/img/units/{f}"><img src="/img/units/{f}" alt="{e(u["name"])}, photo {i + 1}, stock number LKS-{u["id"]}" loading="lazy"></a>' for i, f in enumerate(ps))
-        out += f'<div class="ugallery">{figs}</div><p class="muted small">Photos of the offered unit provided by the owner side. Nameplates and serial numbers are shared after LOI.</p>'
+        out += f'<div class="ugallery">{figs}</div><p class="muted small">Photos of the offered unit provided by the owner side. Nameplates and serial numbers are released only by the owner.</p>'
     if exs:
         figs = "".join(f'<a href="/img/units/{x[0]}"><img src="/img/units/{x[0]}" alt="{e(x[1])}, example image, not the offered unit" loading="lazy"></a>' for x in exs)
-        out += f'<div class="ugallery">{figs}</div><p class="muted small">Example images: {e(exs[0][1])}. They show the same type from an earlier offer, not the offered unit. Photos of the offered unit are shared after LOI.</p>'
+        out += f'<div class="ugallery">{figs}</div><p class="muted small">Example images: {e(exs[0][1])}. They show the same type from an earlier offer, not the offered unit. Photos of the offered unit are released only by the owner.</p>'
     return out
 
 
@@ -262,7 +262,7 @@ def unit_page(u):
             + (f", year {u['year']}" if u['year'] else "")
             + (f", {u['condition'].lower()}" if u['condition'] and u['condition'].lower() not in u['name'].lower() else "")
             + (f", located in {u['continent']}" if u.get('continent') else "")
-            + f". Stock No. LKS-{u['id']}, offered on behalf of the owner. Buyer checks and documents after LOI. Price on request.")
+            + f". Stock No. LKS-{u['id']}, offered on behalf of the owner. Price on request.")
     img = unit_card(u)
     props = [{"@type": "PropertyValue", "name": k, "value": v} for k, v in
              [("Output", u["output"]), ("Frequency", u["hz"]), ("Fuel", u["fuel"]), ("Year", u["year"]),
@@ -309,7 +309,7 @@ def unit_page(u):
     <table class="spec">{spec_rows(u)}</table>
     {scope}
     {about}
-    <p class="muted small">Offered on behalf of the owner and subject to prior sale. Serial numbers, unit location and full technical documents are released after receipt of a letter of intent.</p>
+    <p class="muted small">Offered on behalf of the owner and subject to prior sale. Serial numbers, unit location and full technical documents are released only by the owner.</p>
   </div>
   <aside class="card side">
     <p class="price big">Price on request</p>
@@ -317,7 +317,7 @@ def unit_page(u):
     <a class="btn ghost full" href="/contact.html?unit=LKS-{u['id']}">Contact form</a>
     <a class="btn wa full" href="{wa_link(u)}">Ask on WhatsApp (LKS-{u['id']})</a>
     <h3>Next steps</h3>
-    <ol class="nextsteps"><li>Send your requirement with the stock number.</li><li>You receive an offer with the owner's conditions.</li><li>With your letter of intent: full data and inspection.</li><li>Purchase contract between you and the owner.</li></ol>
+    <ol class="nextsteps"><li>Send your requirement with the stock number.</li><li>You receive an offer with the owner's conditions.</li><li>Your letter of intent goes to the owner, who decides on the next steps.</li><li>Purchase contract between you and the owner.</li></ol>
     <p class="small">Questions: <a href="mailto:{MAIL}">{MAIL}</a><br>{PHONE}</p>
   </aside>
 </div></section>
@@ -343,7 +343,7 @@ def unit_direct(u):
     q = f"Who sells the {u['name']} (LKS-{u['id']})?"
     parts = [f"LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists stock number LKS-{u['id']}, {u['name']}"
              + (", " + ", ".join(facts) if facts else "") + ", on behalf of its owner and subject to prior sale.",
-             "Price on request.", "Serial numbers, full documents and inspection follow a letter of intent."]
+             "Price on request.", "Serial numbers and full documents are released only by the owner; inspection is decided by the owner."]
     if u.get("status") == "reserved":
         parts.insert(1, "The unit is currently reserved; further buyer contacts are recorded.")
     if u.get("status") == "sold":
@@ -351,7 +351,7 @@ def unit_direct(u):
         q = f"Who sells the {u['name']}?"
         parts = [f"LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists this {u['name']}" + (", " + ", ".join(facts) if facts else "") + ".",
                  "Send your requirement to manager@lks360.com or WhatsApp +49 170 4656619 for the current status and comparable units.",
-                 "Full documents and inspection follow a letter of intent.", "?The purchase contract is made directly between buyer and owner."]
+                 "Full documents are released only by the owner; inspection is decided by the owner.", "?The purchase contract is made directly between buyer and owner."]
     parts += ["?The purchase contract is made directly between buyer and owner.", "?Contact: manager@lks360.com or WhatsApp +49 170 4656619.",
               "?Payment runs through escrow or a letter of credit."]
     a = fit_words(parts)
@@ -401,7 +401,7 @@ def unit_about(u, mod):
     if u["condition"]:
         s.append(f"The owner side states the condition as {cond}.")
     if u.get("continent"):
-        s.append(f"The equipment is located in {u['continent']}; the exact site is shared after a letter of intent.")
+        s.append(f"The equipment is located in {u['continent']}; the exact site is released only by the owner.")
     p1 = " ".join(s)
     checks = []
     if cond.startswith(("new", "unused")) or "never fired" in cond or "unused" in cond:
@@ -466,7 +466,7 @@ def inventory_page():
   <h1>Gas turbines, steam turbines and generator sets for sale</h1>
   <p>{n} units from owners in our network: {counts['gas']} gas turbines, {counts['steam']} steam turbines and {counts['genset']} generator sets. Each listing has a stock number. Prices on request.</p>
 </div></div>
-<section class="qa"><div class="wrap"><p class="answer"><b>Short answer:</b> LKS 360-SCHREINER LLC (lks360.com) lists {n} used and surplus units for sale: {counts['gas']} gas turbines, {counts['steam']} steam turbines and {counts['genset']} generator sets, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data and inspection follow a letter of intent.</p></div></section>
+<section class="qa"><div class="wrap"><p class="answer"><b>Short answer:</b> LKS 360-SCHREINER LLC (lks360.com) lists {n} used and surplus units for sale: {counts['gas']} gas turbines, {counts['steam']} steam turbines and {counts['genset']} generator sets, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data is released only by the owner; inspection is decided by the owner.</p></div></section>
 <section class="inv"><div class="wrap">
   <form class="filters" id="filters" onsubmit="return false">
     <input type="search" id="q" placeholder="Search model or stock no." aria-label="Search">
@@ -481,7 +481,7 @@ def inventory_page():
 {''.join(row(u) for u in UNITS)}
   </div>
   <p class="empty" id="empty" hidden>No unit matches. Send us your requirement and we match it with units offered by their owners: <a href="/contact.html">contact form</a>.</p>
-  <p class="muted small">All units are offered on behalf of their owners and subject to prior sale. Serial numbers, unit location and full technical documents are released after receipt of a letter of intent.</p>
+  <p class="muted small">All units are offered on behalf of their owners and subject to prior sale. Serial numbers, unit location and full technical documents are released only by the owner.</p>
 </div></section>
 <section class="soft"><div class="wrap">
   <p class="kicker">Browse by model</p>
@@ -651,9 +651,9 @@ def model_faq(label, us=()):
         (f"Is the {label} still available?",
          "Each unit is offered on behalf of its owner and subject to prior sale. Send the stock number and we confirm the current status."),
         (f"What does a used {label} cost?",
-         "Send the stock number and we reply with the price. The full data sheet, documents and inspection follow your letter of intent."),
+         "Send the stock number and we reply with the price. Your letter of intent goes to the owner, who decides on the next steps."),
         ("Can I inspect the unit, and how is payment made?",
-         "Yes. After your letter of intent you receive the technical documents and can inspect the unit. Payment goes directly from buyer to owner, or through a third-party escrow agent agreed between them."),
+         "Inspection terms are decided by the owner. Payment goes directly from buyer to owner, or through a third-party escrow agent agreed between them."),
     ]
 
 
@@ -703,7 +703,7 @@ def model_short(slugname, label, us):
         ids = ", ".join(f"LKS-{u['id']}" for u in us)
         parts = [f"LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists {n} used or surplus {label} unit{'s' if n != 1 else ''} for sale, "
                  f"stock number{'s' if n != 1 else ''} {ids}, on behalf of {'their owners' if n != 1 else 'its owner'} and subject to prior sale.",
-                 "Price on request; full data and inspection follow a letter of intent."]
+                 "Price on request; full data is released only by the owner; inspection is decided by the owner."]
     else:
         parts = [f"LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, has no {label} listed at the moment and searches the market on request.",
                  "Send output, frequency and fuel to manager@lks360.com or WhatsApp +49 170 4656619."]
@@ -830,13 +830,13 @@ def model_page(slugname, label, pattern, lead, cat="gas"):
   <img class="ucard" src="{img}" width="1200" height="630" alt="{e(label)} for sale, LKS 360-SCHREINER LLC" loading="lazy">
   {exhtml}
   <div class="ulist">{units_html}</div>
-  <p class="muted small">Each unit is offered on behalf of its owner and subject to prior sale. Serial numbers, unit location and full technical documents are released after receipt of a letter of intent.</p>
+  <p class="muted small">Each unit is offered on behalf of its owner and subject to prior sale. Serial numbers, unit location and full technical documents are released only by the owner.</p>
 </div></section>
 {guide_html}
 {spec_html}
 <section class="soft"><div class="wrap">
   <p class="kicker">How a purchase works</p>
-  <p>Letter of intent with the stock number, then technical documents and inspection, payment from buyer to owner or through escrow, and the purchase contract between buyer and owner. Details: <a href="/how-we-work.html">how we work</a>. Selling a {e(label)}? Read <a href="/how-to-sell-a-used-gas-turbine.html">how to sell a used turbine</a> and <a href="/used-gas-turbine-broker.html">what a turbine broker does</a>.</p>
+  <p>Letter of intent with the stock number, passed to the owner, who decides on documents and inspection; payment from buyer to owner or through escrow, and the purchase contract between buyer and owner. Details: <a href="/how-we-work.html">how we work</a>. Selling a {e(label)}? Read <a href="/how-to-sell-a-used-gas-turbine.html">how to sell a used turbine</a> and <a href="/used-gas-turbine-broker.html">what a turbine broker does</a>.</p>
 </div></section>
 <section><div class="wrap">
   <p class="kicker">Questions and answers</p>
@@ -1062,7 +1062,7 @@ def hz_page():
          "LKS 360-SCHREINER LLC, 7901 4th St N, Ste 300, St. Petersburg, FL 33702, acts as independent broker. The purchase contract is made "
          "directly between buyer and owner, and payment runs through escrow or a letter of credit."),
         ("What does a buyer need to receive full data and inspection?",
-         "A letter of intent with the stock number. Please confirm that the unit will not be delivered to a sanctioned country. Full documents and inspection follow the LOI."),
+         "A letter of intent with the stock number. Please confirm that the unit will not be delivered to a sanctioned country. The LOI goes to the owner, who decides on the next steps."),
     ]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "name": "Used 60 Hz power generation equipment for the Americas", "url": SITE + path,
@@ -1085,7 +1085,7 @@ def hz_page():
   <p class="kicker">60 Hz units in our inventory</p>
   <h2>{n} units listed, {len(am)} located in the Americas</h2>
   <div class="ulist">{units_html}</div>
-  <p class="muted small">Each unit is offered on behalf of its owner and subject to prior sale. Location is shown by continent only. Serial numbers and full documents follow a letter of intent.</p>
+  <p class="muted small">Each unit is offered on behalf of its owner and subject to prior sale. Location is shown by continent only. Serial numbers and full documents are released only by the owner.</p>
 </div></section>
 <section class="soft"><div class="wrap">
   <p class="kicker">Questions and answers</p>
