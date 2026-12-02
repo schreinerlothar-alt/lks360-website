@@ -1426,6 +1426,7 @@ for _n in ("how-we-work.html", "buying-used-gas-turbines.html", "gas-turbine-faq
         _full.append(f"## Page: {SITE}/{_n}\n\n" + _plain(_n))
 (ROOT / "llms-full.txt").write_text("\n\n".join(_full) + "\n", encoding="utf-8", newline="\n")
 
+import posthog as _ph; print('PostHog-Code: %d neu, %d vorhanden' % _ph.einfuegen(ROOT))  # Lothar 02.12.2026
 print(len(UNITS), "unit pages,", len(POSTS), "posts,", len(urls), "sitemap URLs")
 if PERF_ERR:
     print("PERF GATE FAILED (fix before push):\n" + "\n".join(PERF_ERR[:30]))
