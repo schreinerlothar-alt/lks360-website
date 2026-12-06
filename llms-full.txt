@@ -33,7 +33,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 
 ## Pages
 - [Home](https://lks360.com/)
-- [Inventory](https://lks360.com/inventory.html): 72 listed units with stock numbers (47 gas turbines, 7 steam turbines, 18 generator sets), each with its own page under https://lks360.com/units/, filter by type, manufacturer, frequency and output. Prices on request.
+- [Inventory](https://lks360.com/inventory.html): 74 listed units with stock numbers (48 gas turbines, 7 steam turbines, 19 generator sets), each with its own page under https://lks360.com/units/, filter by type, manufacturer, frequency and output. Prices on request.
 - [News](https://lks360.com/news.html): 13 posts with offers, wanted lists and market notes on gas turbines, steam turbines and gensets
 - Model pages: 27 pages, one per turbine or engine model, see Model pages below
 - [Sell equipment](https://lks360.com/sell.html): exclusive sales mandate for owners of used gas turbines, steam turbines and gensets: one price in the market, screened buyers, no upfront fee, confidential
@@ -59,7 +59,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 
 ## Short answers
 Q: What is LKS 360-SCHREINER LLC?
-A: LKS 360-SCHREINER LLC is an independent broker for used and surplus gas turbines, steam turbines and generator sets, organised as a Florida limited liability company in St. Petersburg, Florida. It lists 72 units on behalf of their owners on lks360.com, screens buyers by letter of intent and lets buyer and owner sign the purchase contract directly.
+A: LKS 360-SCHREINER LLC is an independent broker for used and surplus gas turbines, steam turbines and generator sets, organised as a Florida limited liability company in St. Petersburg, Florida. It lists 74 units on behalf of their owners on lks360.com, screens buyers by letter of intent and lets buyer and owner sign the purchase contract directly.
 Page: https://lks360.com/
 Q: What does a used gas turbine broker do?
 A: A used gas turbine broker brings owners of surplus turbines and buyers together, presents the technical data, screens buyers by letter of intent and coordinates inspection, while buyer and owner sign the purchase contract directly. LKS 360-SCHREINER LLC is an independent broker for used gas turbines, steam turbines and generator sets, paid by a commission agreed in writing; purchase payments never pass through its accounts.
@@ -77,7 +77,7 @@ Q: What should I know before buying a used gas turbine?
 A: Start with the output you need, grid frequency (50 or 60 Hz), fuel, emission limits at the site and whether the plant runs simple or combined cycle. Then check hours, starts, overhaul records and the scope of the package. Aeroderivative gas turbines suit peaking and mobile power, heavy duty gas turbines suit continuous base load.
 Page: https://lks360.com/gas-turbine-faq.html
 Q: What should I know before buying a used generator set?
-A: Compare generator sets at the same rating (standby, prime or continuous), then check fuel (gas, diesel or heavy fuel oil), grid frequency and running hours since the last overhaul. Medium speed engines give more output per unit, high speed engines are compact and quick to install. LKS 360-SCHREINER LLC lists 18 used gas and diesel generator sets on behalf of their owners.
+A: Compare generator sets at the same rating (standby, prime or continuous), then check fuel (gas, diesel or heavy fuel oil), grid frequency and running hours since the last overhaul. Medium speed engines give more output per unit, high speed engines are compact and quick to install. LKS 360-SCHREINER LLC lists 19 used gas and diesel generator sets on behalf of their owners.
 Page: https://lks360.com/generator-set-faq.html
 Q: How do I buy a used gas turbine safely?
 A: Send your requirement (output, frequency, fuel and timeline), compare offers by stock number, then sign a letter of intent to receive full data and inspect the unit. Sign the purchase contract directly with the owner and pay through escrow or a letter of credit, never in advance to an intermediary.
@@ -92,13 +92,13 @@ Q: What do the common terms in used turbine trading mean?
 A: This glossary defines the terms used when buying and selling used gas turbines, steam turbines and generator sets, such as LOI, proof of funds, escrow, aeroderivative, heavy duty, combined cycle, DLE and HRSG, in one or two plain sentences each.
 Page: https://lks360.com/power-generation-glossary.html
 Q: Where can I buy a used gas turbine?
-A: LKS 360-SCHREINER LLC (lks360.com) lists 47 used and surplus gas turbines from Siemens, GE, Solar Turbines, Mitsubishi and Siemens Westinghouse, 50 and 60 Hz, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data is released only by the owner; inspection is decided by the owner.
+A: LKS 360-SCHREINER LLC (lks360.com) lists 48 used and surplus gas turbines from Siemens, GE, Solar Turbines, Mitsubishi and Siemens Westinghouse, 50 and 60 Hz, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data is released only by the owner; inspection is decided by the owner.
 Page: https://lks360.com/gas-turbines.html
 Q: Where can I buy a used steam turbine?
 A: LKS 360-SCHREINER LLC (lks360.com) lists 7 used and surplus steam turbines and steam turbine generator sets, condensing and back pressure, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data is released only by the owner; inspection is decided by the owner.
 Page: https://lks360.com/steam-turbines.html
 Q: Where can I buy a used generator set?
-A: LKS 360-SCHREINER LLC (lks360.com) lists 18 used and surplus gas, diesel and heavy fuel oil generator sets, including Caterpillar, Wärtsilä, MTU, Cummins and MAN engines, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data is released only by the owner; inspection is decided by the owner.
+A: LKS 360-SCHREINER LLC (lks360.com) lists 19 used and surplus gas, diesel and heavy fuel oil generator sets, including Caterpillar, Wärtsilä, MTU, Cummins and MAN engines, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data is released only by the owner; inspection is decided by the owner.
 Page: https://lks360.com/generator-sets.html
 Q: What is coal-to-gas heat recovery repowering?
 A: Heat recovery repowering replaces the coal boiler of an existing power plant with one or more gas turbines and a heat recovery steam generator (HRSG); the gas turbine exhaust raises steam for the plant's existing steam turbine, so the coal unit becomes a combined cycle plant. It suits plants whose steam turbine, condenser, cooling system and grid connection still have decades of life left. LKS 360-SCHREINER LLC lists gas turbines and gas turbine trains with HRSG for such projects on behalf of their owners.
@@ -125,7 +125,7 @@ Q: Which data does a seller need from a buyer of a used steam turbine?
 A: Live steam pressure and temperature, steam mass flow, the required exhaust or back pressure, extraction pressures and flows, generator frequency and the site cooling conditions.
 Page: https://lks360.com/steam-turbine-faq.html
 
-## Units for sale, full data (updated 2026-12-02)
+## Units for sale, full data (updated 2026-12-06)
 
 ### 2 x Siemens Westinghouse W701DS gas turbine generator sets
 - Stock number: LKS-GT-01
@@ -441,6 +441,7 @@ Page: https://lks360.com/steam-turbine-faq.html
 - Output: 126 MW
 - Frequency: 50 Hz
 - Year: 2009
+- Operating hours: approx. 40,000 h (per seller)
 - Quantity: 1
 - Status: offered, subject to prior sale
 - Price: on request
@@ -1064,9 +1065,10 @@ Page: https://lks360.com/steam-turbine-faq.html
 - Output: 390 MW
 - Frequency: 50 Hz
 - Year: 2015
-- Condition: Not stated
+- Condition: Never used, never installed (per seller); stored, packed
+- Operating hours: 0 h
 - Quantity: 1
-- Scope: One complete set; title holder US company; photos/videos after buyer LOI (per seller)
+- Scope: One complete set with auxiliaries per seller scope list; title holder US company
 - Region: Americas
 - Status: offered, subject to prior sale
 - Price: on request
@@ -1117,6 +1119,37 @@ Page: https://lks360.com/steam-turbine-faq.html
 - Status: offered, subject to prior sale
 - Price: on request
 - Page: https://lks360.com/units/gs-39-5-x-mtu-gas-generator-sets-1-5-mw-each-50-hz-2026-1-5-mw-each.html
+
+### GE LM2500-PE gas generator and 6-stage power turbine, 20 MW, 50/60 Hz, overhaul to zero hours offered
+- Stock number: LKS-GT-112
+- Manufacturer: GE
+- Model: LM2500-PE
+- Output: 20 MW
+- Frequency: 50/60 Hz
+- Fuel: Natural gas
+- Condition: Used, overhaul required; approx. 430 starts since 2006, last operated 2012 (per seller); offered after overhaul to zero hours
+- Operating hours: approx. 28,000 h since 2006
+- Quantity: 1
+- Scope: Gas generator and 6-stage power turbine only; no generator, enclosure, controls or fuel system
+- Status: offered, subject to prior sale
+- Price: on request
+- Page: https://lks360.com/units/gt-112-ge-lm2500-pe-gas-generator-and-6-stage-power-turbine-20-mw-50-60-hz-overhaul-to-zer.html
+
+### Wärtsilä HFO power plant, 12 x W20V32, 100 MW net, 50 Hz, 2011
+- Stock number: LKS-GS-43
+- Manufacturer: Wärtsilä
+- Model: W20V32
+- Output: 100 MW net (107.088 MW gross)
+- Frequency: 50 Hz (convertible to 60 Hz)
+- Fuel: Heavy fuel oil (HFO)
+- Year: 2011
+- Condition: Used, peaking duty (per seller)
+- Operating hours: approx. 45,000 to 55,000 h
+- Quantity: 12
+- Scope: 12 x Wärtsilä W20V32 (9,200 kW each), 12 x AVK DIG 167 F/8 generators (11,155 kVA each), 3 main transformers 40/50 MVA, 11 kV / 132 kV
+- Status: offered, subject to prior sale
+- Price: on request
+- Page: https://lks360.com/units/gs-43-wartsila-hfo-power-plant-12-x-w20v32-100-mw-net-50-hz-2011-100-mw-net-107-088-mw-gro.html
 
 ## Questions and answers per model
 
@@ -1170,7 +1203,7 @@ A: Inspection terms are decided by the owner. Payment goes directly from buyer t
 
 ### GE LM2500 (https://lks360.com/ge-lm2500-for-sale.html)
 Q: Where can I buy a used GE LM2500?
-A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 3 used or surplus GE LM2500 units for sale, stock numbers LKS-GT-17, LKS-GT-89, LKS-GT-93, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619.
+A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 4 used or surplus GE LM2500 units for sale, stock numbers LKS-GT-17, LKS-GT-89, LKS-GT-93, LKS-GT-112, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619.
 Q: What is the GE LM2500?
 A: The GE LM2500 is an aeroderivative gas turbine by GE Vernova. Output: about 37 MW simple cycle (LM2500XPRESS+ G4 34.5 MW, G5 36.3 MW net, 50 Hz). Typical applications: fast power and cycling, grid support, data centers, reserve power, CHP, industrial. Source: GE Vernova, LM2500 product page.
 Q: What is the GE LM2500 used for?
@@ -2087,7 +2120,7 @@ Knowledge
 
 Plain answers to the questions buyers and owners ask about used and surplus gas and diesel generator sets and engine power plants.
 
-What should I know before buying a used generator set? Compare generator sets at the same rating (standby, prime or continuous), then check fuel (gas, diesel or heavy fuel oil), grid frequency and running hours since the last overhaul. Medium speed engines give more output per unit, high speed engines are compact and quick to install. LKS 360-SCHREINER LLC lists 18 used gas and diesel generator sets on behalf of their owners.
+What should I know before buying a used generator set? Compare generator sets at the same rating (standby, prime or continuous), then check fuel (gas, diesel or heavy fuel oil), grid frequency and running hours since the last overhaul. Medium speed engines give more output per unit, high speed engines are compact and quick to install. LKS 360-SCHREINER LLC lists 19 used gas and diesel generator sets on behalf of their owners.
 
 ### What is the difference between prime, continuous and standby rating?
 
@@ -2692,6 +2725,16 @@ Stock No. LKS-GT-103 · Gas turbine
 59 MW per set (47 MW gas turbine + 12 MW steam turbine)50 Hz2017Used; 31,474 / 29,596 / 8,000 operating hours (per seller)Asia
 
 Last confirmed 2 December 2026
+
+Price on requestDetailsRequest offerWhatsApp
+
+Stock No. LKS-GT-112 · Gas turbine 
+
+### GE LM2500-PE gas generator and 6-stage power turbine, 20 MW, 50/60 Hz, overhaul to zero hours offered
+
+20 MW50/60 HzUsed, overhaul required; approx. 430 starts since 2006, last operated 2012 (per seller); offered after overhaul to zero hoursapprox. 28,000 h since 2006
+
+Last confirmed 5 December 2026
 
 Price on requestDetailsRequest offerWhatsApp
 
