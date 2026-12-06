@@ -104,11 +104,24 @@ def approx(n, unit):
     # Owner rule: hours and starts only rounded ("approx. 86,000 h"); 0 stays exact.
     if n in ("", None):
         return ""
-    n = int(str(n).replace(",", ""))
-    if n == 0:
-        return f"0 {unit}"
-    step = 1000 if n >= 10000 else 100 if n >= 1000 else 10
-    return f"approx. {round(n / step) * step:,} {unit}"
+
+    def rund(z):
+        z = int(str(z).replace(",", ""))
+        step = 1000 if z >= 10000 else 100 if z >= 1000 else 10
+        return f"{round(z / step) * step:,}" if z else "0"
+
+    s = str(n).strip()
+    # 06.12.2026: also a range ("44,660 to 55,477") or a number with a note ("39,936 (per seller)");
+    # before, any text in the field stopped the whole build. Same rounding rule as for a single number.
+    m = re.fullmatch(r"([\d,]+)\s*(?:to|-|–)\s*([\d,]+)\s*(.*)", s)
+    if m:
+        return f"approx. {rund(m.group(1))} to {rund(m.group(2))} {unit}" + (f" {m.group(3)}" if m.group(3) else "")
+    m = re.fullmatch(r"([\d,]+)\s*(.*)", s)
+    if not m:
+        return s
+    if int(m.group(1).replace(",", "")) == 0:
+        return f"0 {unit}" + (f" {m.group(2)}" if m.group(2) else "")
+    return f"approx. {rund(m.group(1))} {unit}" + (f" {m.group(2)}" if m.group(2) else "")
 
 
 def badge(u):
