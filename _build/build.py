@@ -200,7 +200,7 @@ def chips(u):
 def row(u):
     cat = CATS[u["cat"]][0]
     hz = u["hz"].replace(" Hz", "") if u["hz"] else ""
-    return f"""<article class="unit" data-cat="{u['cat']}" data-make="{e(u['make'] or 'Other')}" data-hz="{e(hz)}" data-mw="{u['mw'] if u['mw'] is not None else ''}" data-text="{e((u['id']+' '+u['name']+' '+u['model']).lower())}">
+    return f"""<article class="unit" data-cat="{u['cat']}" data-make="{e(u['make'] or 'Other')}" data-hz="{e(hz)}" data-mw="{u['mw'] if u['mw'] is not None else ''}">
   <a class="uthumb" href="{u['url']}"><img src="/img/cards/lks-{u['id'].lower()}.jpg" width="1200" height="630" alt="{e(u['name'])}, stock number LKS-{u['id']}" loading="lazy"></a>
   <div class="ubody">
     <p class="ustock">Stock No. LKS-{u['id']} · {cat} {badge(u)}</p>
@@ -208,7 +208,7 @@ def row(u):
     <p class="chips">{chips(u)}</p>
     <p class="confirmed">{confirmed(u)}</p>
   </div>
-  <div class="uact"><p class="price">Price on request</p><a class="btn sm" href="{u['url']}">Details</a><a class="btn sm ghost" href="{mailto_card(u)}">Request offer</a><a class="btn sm wa" href="{wa_link_card(u)}">WhatsApp</a></div>
+  <div class="uact"><p class="price">Price on request</p><a class="btn sm ghost" href="{mailto_card(u)}">Request offer</a><a class="btn sm wa" href="{wa_link_card(u)}">WhatsApp</a></div>
 </article>"""
 
 
@@ -232,7 +232,7 @@ def photos_html(u):
 
 
 def mailto_card(u):
-    # Inventory cards: subject only (stock number); the full request form stays on the unit page (inventory < 150 KB, 02.12.2026).
+    # Inventory cards: subject only (stock number); the full request form stays on the unit page (inventory < 150 KB, 02.12.2026). 08.12.2026: no Details button (thumb and title link the unit page), ItemList without names.
     from urllib.parse import quote
     return f"mailto:{MAIL}?subject={quote('Request LKS-' + u['id'])}"
 
@@ -481,7 +481,7 @@ def inventory_page():
     makes = sorted({u["make"] or "Other" for u in UNITS})
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "LKS 360-SCHREINER LLC inventory",
           "numberOfItems": n, "itemListElement": [
-              {"@type": "ListItem", "position": i + 1, "url": SITE + u["url"], "name": u["name"]} for i, u in enumerate(UNITS)]}
+              {"@type": "ListItem", "position": i + 1, "url": SITE + u["url"]} for i, u in enumerate(UNITS)]}
     opts = "".join(f'<option value="{e(m)}">{e(m)}</option>' for m in makes)
     return head(f"Used Gas Turbines, Steam Turbines and Generator Sets for Sale | Inventory | LKS 360-SCHREINER LLC",
                 f"{n} gas turbines, steam turbines and generator sets for sale: Siemens, GE, Solar, Mitsubishi, Caterpillar, Wärtsilä and more. 50 and 60 Hz. Offered on behalf of the owners.",

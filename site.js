@@ -15,7 +15,7 @@
       var range = f.mw.value ? f.mw.value.split('-').map(Number) : null;
       units.forEach(function (u) {
         var d = u.dataset, mw = d.mw === '' ? null : Number(d.mw);
-        var ok = (!q || d.text.indexOf(q) > -1) &&
+        var ok = (!q || (d.text || u.textContent).toLowerCase().indexOf(q) > -1) &&
           (!f.cat.value || d.cat === f.cat.value) &&
           (!f.make.value || d.make === f.make.value) &&
           (!f.hz.value || d.hz.indexOf(f.hz.value) > -1) &&
