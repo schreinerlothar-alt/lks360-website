@@ -34,7 +34,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 ## Pages
 - [Home](https://lks360.com/)
 - [Inventory](https://lks360.com/inventory.html): 84 listed units with stock numbers (53 gas turbines, 7 steam turbines, 24 generator sets), each with its own page under https://lks360.com/units/, filter by type, manufacturer, frequency and output. Prices on request.
-- [News](https://lks360.com/news.html): 14 posts with offers, wanted lists and market notes on gas turbines, steam turbines and gensets
+- [News](https://lks360.com/news.html): 15 posts with offers, wanted lists and market notes on gas turbines, steam turbines and gensets
 - Model pages: 27 pages, one per turbine or engine model, see Model pages below
 - [Sell equipment](https://lks360.com/sell.html): exclusive sales mandate for owners of used gas turbines, steam turbines and gensets: one price in the market, screened buyers, no upfront fee, confidential
 - [Contact](https://lks360.com/contact.html): requirement form, email and phone
@@ -125,7 +125,7 @@ Q: Which data does a seller need from a buyer of a used steam turbine?
 A: Live steam pressure and temperature, steam mass flow, the required exhaust or back pressure, extraction pressures and flows, generator frequency and the site cooling conditions.
 Page: https://lks360.com/steam-turbine-faq.html
 
-## Units for sale, full data (updated 2026-12-08)
+## Units for sale, full data (updated 2026-12-09)
 
 ### 2 x Siemens Westinghouse W701DS gas turbine generator sets
 - Stock number: LKS-GT-01
@@ -1597,6 +1597,18 @@ A: Send the stock number and we reply with the price. Your letter of intent goes
 Q: Can I inspect the unit, and how is payment made?
 A: Inspection terms are decided by the owner. Payment goes directly from buyer to owner, or through a third-party escrow agent agreed between them.
 
+### Pratt & Whitney FT8 (https://lks360.com/pratt-whitney-ft8-for-sale.html)
+Q: Where can I buy a used Pratt & Whitney FT8?
+A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, has no Pratt & Whitney FT8 listed at the moment and searches the market on request. Send output, frequency and fuel to manager@lks360.com or WhatsApp +49 170 4656619. Comparable units of other models are listed with stock numbers.
+Q: Who sells the Pratt & Whitney FT8 units listed here?
+A: LKS 360-SCHREINER LLC, a Florida limited liability company and independent broker, lists each unit on behalf of its owner. The purchase contract is made directly between buyer and owner.
+Q: Is the Pratt & Whitney FT8 still available?
+A: Each unit is offered on behalf of its owner and subject to prior sale. Send the stock number and we confirm the current status.
+Q: What does a used Pratt & Whitney FT8 cost?
+A: Send the stock number and we reply with the price. Your letter of intent goes to the owner, who decides on the next steps.
+Q: Can I inspect the unit, and how is payment made?
+A: Inspection terms are decided by the owner. Payment goes directly from buyer to owner, or through a third-party escrow agent agreed between them.
+
 ### Siemens SGT-100 (https://lks360.com/siemens-sgt-100-for-sale.html)
 Q: Where can I buy a used Siemens SGT-100?
 A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 1 used or surplus Siemens SGT-100 unit for sale, stock number LKS-GT-29, on behalf of its owner and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. The purchase contract is made directly between buyer and owner.
@@ -1863,6 +1875,18 @@ A: LKS 360-SCHREINER LLC, a Florida limited liability company and independent br
 Q: Is the Caterpillar 3516 still available?
 A: Each unit is offered on behalf of its owner and subject to prior sale. Send the stock number and we confirm the current status.
 Q: What does a used Caterpillar 3516 cost?
+A: Send the stock number and we reply with the price. Your letter of intent goes to the owner, who decides on the next steps.
+Q: Can I inspect the unit, and how is payment made?
+A: Inspection terms are decided by the owner. Payment goes directly from buyer to owner, or through a third-party escrow agent agreed between them.
+
+### Caterpillar G3520 (https://lks360.com/caterpillar-g3520-for-sale.html)
+Q: Where can I buy a used Caterpillar G3520?
+A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 3 used or surplus Caterpillar G3520 units for sale, stock numbers LKS-GS-13, LKS-GS-38, LKS-GS-44, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619.
+Q: Who sells the Caterpillar G3520 units listed here?
+A: LKS 360-SCHREINER LLC, a Florida limited liability company and independent broker, lists each unit on behalf of its owner. The purchase contract is made directly between buyer and owner.
+Q: Is the Caterpillar G3520 still available?
+A: Each unit is offered on behalf of its owner and subject to prior sale. Send the stock number and we confirm the current status.
+Q: What does a used Caterpillar G3520 cost?
 A: Send the stock number and we reply with the price. Your letter of intent goes to the owner, who decides on the next steps.
 Q: Can I inspect the unit, and how is payment made?
 A: Inspection terms are decided by the owner. Payment goes directly from buyer to owner, or through a third-party escrow agent agreed between them.

@@ -36,7 +36,7 @@ ALL_UNITS = json.loads(_UNITS_FILE.read_text(encoding="utf-8"))
 UNITS = [u for u in ALL_UNITS if u.get("status") != "hidden"]
 OPEN_UNITS = UNITS
 LISTED = "21 October 2026"
-UPDATED = "25 November 2026"
+UPDATED = "9 December 2026"
 TODAY = datetime.date.today().isoformat()
 SITE = "https://lks360.com"
 MAIL = "manager@lks360.com"
@@ -572,6 +572,8 @@ MODELS = [
      "Siemens SGT-400 industrial gas turbines, offered on behalf of their owners."),
     ("siemens-sgt-300-for-sale", "Siemens SGT-300", r"SGT-300",
      "Siemens SGT-300 industrial gas turbines, offered on behalf of their owners."),
+    ("pratt-whitney-ft8-for-sale", "Pratt & Whitney FT8", r"FT8",
+     "Pratt & Whitney FT8 aeroderivative gas turbines and twin packs, offered on behalf of their owners."),
     ("siemens-sgt-100-for-sale", "Siemens SGT-100", r"SGT-100",
      "Siemens SGT-100 industrial gas turbine generator sets, offered on behalf of their owners."),
     ("ge-frame-9e-for-sale", "GE Frame 9E", r"Frame 9E|9171E",
@@ -600,6 +602,8 @@ MODELS = [
      "Caterpillar G20CM34 gas generator sets, offered on behalf of their owners.", "genset"),
     ("caterpillar-3516-for-sale", "Caterpillar 3516", r"3516",
      "Caterpillar 3516B and 3516C generator sets, offered on behalf of their owners.", "genset"),
+    ("caterpillar-g3520-for-sale", "Caterpillar G3520", r"G3520",
+     "Caterpillar G3520 gas generator sets, offered on behalf of their owners.", "genset"),
     ("wartsila-34sg-for-sale", "Wärtsilä 34SG", r"34SG",
      "Wärtsilä 34SG gas engine power plants, offered on behalf of their owners.", "genset"),
     ("wartsila-32-for-sale", "Wärtsilä 32 (Vasa 32)", r"Vasa\s*\d*V?32",

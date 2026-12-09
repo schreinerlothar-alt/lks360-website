@@ -34,7 +34,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 ## Pages
 - [Home](https://lks360.com/)
 - [Inventory](https://lks360.com/inventory.html): 84 listed units with stock numbers (53 gas turbines, 7 steam turbines, 24 generator sets), each with its own page under https://lks360.com/units/, filter by type, manufacturer, frequency and output. Prices on request.
-- [News](https://lks360.com/news.html): 14 posts with offers, wanted lists and market notes on gas turbines, steam turbines and gensets
+- [News](https://lks360.com/news.html): 15 posts with offers, wanted lists and market notes on gas turbines, steam turbines and gensets
 - Model pages: 27 pages, one per turbine or engine model, see Model pages below
 - [Sell equipment](https://lks360.com/sell.html): exclusive sales mandate for owners of used gas turbines, steam turbines and gensets: one price in the market, screened buyers, no upfront fee, confidential
 - [Contact](https://lks360.com/contact.html): requirement form, email and phone
@@ -57,7 +57,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 - [Imprint](https://lks360.com/imprint.html)
 - [Privacy Policy](https://lks360.com/privacy.html)
 
-## Units for sale (stock list, updated 2026-12-08)
+## Units for sale (stock list, updated 2026-12-09)
 - [LKS-GT-01: 2 x Siemens Westinghouse W701DS gas turbine generator sets](https://lks360.com/units/gt-01-2-x-siemens-westinghouse-w701ds-gas-turbine-generator-sets-127-8-mw-each-255-6-mw-to.html): 127.8 MW each, 255.6 MW total, 50 Hz, Rebuilt, unused since rebuild. Price on request, subject to prior sale.
 - [LKS-GT-02: Siemens SGT-800 gas turbines](https://lks360.com/units/gt-02-siemens-sgt-800-gas-turbines-51-9-mw.html): 47.5 to 57 MW (depending on rating), 50/60 Hz, New. Price on request, subject to prior sale.
 - [LKS-GT-03: Siemens SGT-800 combined cycle blocks](https://lks360.com/units/gt-03-siemens-sgt-800-combined-cycle-blocks-53-mw-gt-plus-25-mw-st.html): 53 MW GT + 25 MW ST, 50 Hz, 2017, reserved. Price on request, subject to prior sale.
@@ -157,6 +157,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 - [Siemens SGT-700 for sale](https://lks360.com/siemens-sgt-700-for-sale.html)
 - [Siemens SGT-400 for sale](https://lks360.com/siemens-sgt-400-for-sale.html)
 - [Siemens SGT-300 for sale](https://lks360.com/siemens-sgt-300-for-sale.html)
+- [Pratt & Whitney FT8 for sale](https://lks360.com/pratt-whitney-ft8-for-sale.html)
 - [Siemens SGT-100 for sale](https://lks360.com/siemens-sgt-100-for-sale.html)
 - [GE Frame 9E for sale](https://lks360.com/ge-frame-9e-for-sale.html)
 - [Siemens Westinghouse W701 and W501 for sale](https://lks360.com/siemens-westinghouse-w701-w501-for-sale.html)
@@ -171,6 +172,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 - [Siemens SST-300 for sale](https://lks360.com/siemens-sst-300-for-sale.html)
 - [Caterpillar G20CM34 for sale](https://lks360.com/caterpillar-g20cm34-for-sale.html)
 - [Caterpillar 3516 for sale](https://lks360.com/caterpillar-3516-for-sale.html)
+- [Caterpillar G3520 for sale](https://lks360.com/caterpillar-g3520-for-sale.html)
 - [Wärtsilä 34SG for sale](https://lks360.com/wartsila-34sg-for-sale.html)
 - [Wärtsilä 32 (Vasa 32) for sale](https://lks360.com/wartsila-32-for-sale.html)
 - [MAN 32/40 for sale](https://lks360.com/man-32-40-for-sale.html)
@@ -187,6 +189,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 - [Wärtsilä 34SG vs Jenbacher J620](https://lks360.com/wartsila-34sg-vs-jenbacher-j620.html)
 
 ## News
+- [New Arrivals 9 December 2026: SGT-800, SGT-700, LM6000 and gensets](https://lks360.com/news/new-arrivals-ft8-sgt-800-sgt-700-sgt-600-lm6000-gensets-9-december-2026.html)
 - [Wanted 6 December 2026: Siemens SGT-800, GE LM6000, Frame 5, SGT-600 and gas gensets for our buyers](https://lks360.com/news/wanted-6-december-2026-sgt-800-lm6000-frame-5-sgt-600-gas-gensets.html)
 - [New Arrivals 1 December 2026: 4 x GE Frame 7BE, GE LM2500+G4, Siemens SGT-300, Nuovo Pignone PGT5-D](https://lks360.com/news/new-arrivals-ge-frame-7be-lm2500-g4-sgt-300-pgt5-1-december-2026.html)
 - [New Arrival 25 November 2026: Barge Mounted Power Plant, 10 x Wärtsilä Vasa 18V32D, 55 MW, 60 Hz](https://lks360.com/news/new-arrival-barge-mounted-power-plant-wartsila-vasa-18v32d-55-mw-25-november-2026.html)
@@ -250,6 +253,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 - Where can I buy a used Siemens SGT-700? LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 4 used or surplus Siemens SGT-700 units for sale, stock numbers LKS-GT-05, LKS-GT-25, LKS-GT-26, LKS-GT-116, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619. (https://lks360.com/siemens-sgt-700-for-sale.html)
 - Where can I buy a used Siemens SGT-400? LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 1 used or surplus Siemens SGT-400 unit for sale, stock number LKS-GT-27, on behalf of its owner and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. The purchase contract is made directly between buyer and owner. (https://lks360.com/siemens-sgt-400-for-sale.html)
 - Where can I buy a used Siemens SGT-300? LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 3 used or surplus Siemens SGT-300 units for sale, stock numbers LKS-GT-28, LKS-GT-45, LKS-GT-97, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619. (https://lks360.com/siemens-sgt-300-for-sale.html)
+- Where can I buy a used Pratt & Whitney FT8? LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, has no Pratt & Whitney FT8 listed at the moment and searches the market on request. Send output, frequency and fuel to manager@lks360.com or WhatsApp +49 170 4656619. Comparable units of other models are listed with stock numbers. (https://lks360.com/pratt-whitney-ft8-for-sale.html)
 - Where can I buy a used Siemens SGT-100? LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 1 used or surplus Siemens SGT-100 unit for sale, stock number LKS-GT-29, on behalf of its owner and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. The purchase contract is made directly between buyer and owner. (https://lks360.com/siemens-sgt-100-for-sale.html)
 - Where can I buy a used GE Frame 9E? LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 2 used or surplus GE Frame 9E units for sale, stock numbers LKS-GT-30, LKS-GT-36, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619. (https://lks360.com/ge-frame-9e-for-sale.html)
 - Where can I buy a used Siemens Westinghouse W701 and W501? LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 2 used or surplus Siemens Westinghouse W701 and W501 units for sale, stock numbers LKS-GT-01, LKS-GT-09, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. (https://lks360.com/siemens-westinghouse-w701-w501-for-sale.html)
@@ -264,6 +268,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 - Where can I buy a used Siemens SST-300? LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 1 used or surplus Siemens SST-300 unit for sale, stock number LKS-ST-03, on behalf of its owner and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. The purchase contract is made directly between buyer and owner. (https://lks360.com/siemens-sst-300-for-sale.html)
 - Where can I buy a used Caterpillar G20CM34? LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 2 used or surplus Caterpillar G20CM34 units for sale, stock numbers LKS-GS-01, LKS-GS-02, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619. (https://lks360.com/caterpillar-g20cm34-for-sale.html)
 - Where can I buy a used Caterpillar 3516? LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 2 used or surplus Caterpillar 3516 units for sale, stock numbers LKS-GS-05, LKS-GS-07, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619. (https://lks360.com/caterpillar-3516-for-sale.html)
+- Where can I buy a used Caterpillar G3520? LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 3 used or surplus Caterpillar G3520 units for sale, stock numbers LKS-GS-13, LKS-GS-38, LKS-GS-44, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619. (https://lks360.com/caterpillar-g3520-for-sale.html)
 - Where can I buy a used Wärtsilä 34SG? LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 2 used or surplus Wärtsilä 34SG units for sale, stock numbers LKS-GS-14, LKS-GS-45, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619. (https://lks360.com/wartsila-34sg-for-sale.html)
 - Where can I buy a used Wärtsilä 32 (Vasa 32)? LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 1 used or surplus Wärtsilä 32 (Vasa 32) unit for sale, stock number LKS-GS-26, on behalf of its owner and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619. (https://lks360.com/wartsila-32-for-sale.html)
 - Where can I buy a used MAN 32/40? LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 1 used or surplus MAN 32/40 unit for sale, stock number LKS-GS-04, on behalf of its owner and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. The purchase contract is made directly between buyer and owner. (https://lks360.com/man-32-40-for-sale.html)
