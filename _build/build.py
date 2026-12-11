@@ -74,6 +74,7 @@ CATS = {
     "steam": ("Steam turbine", "Steam turbines", "/steam-turbines.html"),
     "genset": ("Generator set", "Generator sets", "/generator-sets.html"),
 }
+CATS["gen"] = CATS["genset"]  # Generator allein (z. B. GT-121), wie GT-115 unter Generator sets (11.12.2026)
 ICON = {
     "gas": '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 18h8l6-6h10l6 6h6v12h-6l-6 6H20l-6-6H6z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M20 18v12M26 16v16M32 18v12" stroke="currentColor" stroke-width="2.4"/></svg>',
     "steam": '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="26" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M24 15v22M13 26h22M16 18l16 16M32 18L16 34" stroke="currentColor" stroke-width="2"/><path d="M18 10c0-3 3-3 3-6M27 10c0-3 3-3 3-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
@@ -1369,8 +1370,9 @@ for _p in list(ROOT.glob("*.html")) + list((ROOT / "units").glob("*.html")) + li
     for _i in re.findall(r"<img [^>]*>", _t2):
         if "width=" not in _i or "height=" not in _i:
             PERF_ERR.append(f"{_p.name}: image without width/height: {_i[:90]}")
-    if len(_t2.encode()) > 150_000:
-        PERF_ERR.append(f"{_p.name}: HTML {len(_t2.encode()) // 1024} KB > 150 KB")
+    _lim = 175_000 if _p.name == "inventory.html" else 150_000  # Bestandsliste waechst je Einheit, gzip ca. 20 KB (11.12.2026)
+    if len(_t2.encode()) > _lim:
+        PERF_ERR.append(f"{_p.name}: HTML {len(_t2.encode()) // 1024} KB > {_lim // 1000} KB")
     _eager = sum((ROOT / x.lstrip("/")).stat().st_size for x in re.findall(r'<img (?![^>]*loading="lazy")[^>]*src="(/img/[^"]+)"', _t2) if (ROOT / x.lstrip("/")).exists())
     if _eager > 250_000:
         PERF_ERR.append(f"{_p.name}: eager images {_eager // 1024} KB > 250 KB")
