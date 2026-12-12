@@ -258,7 +258,7 @@ def spec_rows(u):
             ("Model", u["model"] if u["make"] else ""), ("Quantity", u.get("qty", "")), ("Output", u["output"]),
             ("Frequency", u["hz"]), ("Fuel", u["fuel"]), ("Year", u["year"]), ("Condition", u["condition"]),
             ("Operating hours", approx(u.get("hours"), "h")), ("Starts", approx(u.get("starts"), "starts")),
-            ("Location", u.get("continent", "")), ("Status", {"reserved": "Reserved", "sold": ""}.get(u.get("status"), "Available")),
+            ("Location", u.get("continent", "")), ("Status", {"reserved": "Reserved", "sold": "", "reconfirm": "On request, subject to the owner's reconfirmation"}.get(u.get("status"), "Available")),
             ("Price", "On request"), ("Last confirmed", long_date(u["confirmed"]) if u.get("confirmed") else LISTED)]
     return "\n".join(f"<tr><th>{k}</th><td>{e(v) if v else '<span class=muted>On request</span>'}</td></tr>" for k, v in rows)
 
@@ -1440,7 +1440,7 @@ def _unit_full(u):
     rows = [("Stock number", "LKS-" + u["id"]), ("Manufacturer", u.get("make")), ("Model", u.get("model")), ("Output", u.get("output")),
             ("Frequency", u.get("hz")), ("Fuel", u.get("fuel")), ("Year", str(u.get("year") or "")), ("Condition", u.get("condition")),
             ("Operating hours", approx(u.get("hours"), "h")), ("Quantity", str(u.get("qty") or "")), ("Scope", u.get("scope")),
-            ("Region", u.get("continent")), ("Status", "reserved" if u.get("status") == "reserved" else "offered, subject to prior sale"),
+            ("Region", u.get("continent")), ("Status", "reserved" if u.get("status") == "reserved" else ("on request, subject to the owner's reconfirmation" if u.get("status") == "reconfirm" else "offered, subject to prior sale")),
             ("Price", "on request"), ("Page", SITE + u["url"])]
     return f"### {u['name']}\n" + "\n".join(f"- {k}: {v}" for k, v in rows if v)
 _full = [llms_head.strip(), "## Short answers\n" + "\n".join(f"Q: {short_answer(k)[0]}\nA: {short_answer(k)[1]}\nPage: {SITE}/{'' if k == 'index.html' else k}" for k in SHORT)
