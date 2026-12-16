@@ -36,7 +36,7 @@ ALL_UNITS = json.loads(_UNITS_FILE.read_text(encoding="utf-8"))
 UNITS = [u for u in ALL_UNITS if u.get("status") != "hidden"]
 OPEN_UNITS = UNITS
 LISTED = "21 October 2026"
-UPDATED = "9 December 2026"
+UPDATED = "16 December 2026"
 TODAY = datetime.date.today().isoformat()
 SITE = "https://lks360.com"
 MAIL = "manager@lks360.com"
