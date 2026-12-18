@@ -87,7 +87,8 @@ SAMEAS = ["https://www.wikidata.org/wiki/Q142084953", "https://www.linkedin.com/
           "https://www.crunchbase.com/organization/lks-360-schreiner-llc", "https://www.facebook.com/groups/606333518127054",
           "https://www.pinterest.com/schreinerlothar/", "https://x.com/lothar81795958", "https://www.instagram.com/lotschrei/",
           "https://www.youtube.com/channel/UCP2-Bw2a4iCVZOgQC1tMshQ",
-          "https://www.tiktok.com/@lks360turbines"]
+          "https://www.tiktok.com/@lks360turbines",
+          "https://www.thomasnet.com/company/lks-360-schreiner-llc-31016099/profile", "https://surplusrecord.com/dealer/lks-360-schreiner-llc/"]
 ORG_ADDRESS = {"@type": "PostalAddress", "streetAddress": "7901 4th St N, Ste 300", "addressLocality": "St. Petersburg",
                "addressRegion": "FL", "postalCode": "33702", "addressCountry": "US"}
 WA = "https://wa.me/491704656619"
