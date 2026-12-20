@@ -719,7 +719,7 @@ Page: https://lks360.com/steam-turbine-faq.html
 - Condition: Used, 22,625 operating hours, 556 starts; idle since October 2019 (gas uneconomic, not a fault), stored at owner's site; no load test possible on site; inspection welcome; December 2025 borescope report and log sheets available
 - Operating hours: approx. 23,000 h
 - Quantity: 1
-- Scope: Solar Taurus 60 S/N 1962T, Turbomach TBM-T60 package S/N 10942 T1, Leroy-Somer LSA 56 BUL85-4P generator 5,400 kW / 6,750 kVA, 11 kV, 50 Hz; control panel, gas receiving unit, chimney, air compressor, air receiving container, pumps; no transformer; FOB Indian port
+- Scope: Solar Taurus 60, Turbomach TBM-T60 package, Leroy-Somer LSA 56 BUL85-4P generator 5,400 kW / 6,750 kVA, 11 kV, 50 Hz; control panel, gas receiving unit, chimney, air compressor, air receiving container, pumps; no transformer; FOB Asian port
 - Region: Asia
 - Status: on request, subject to the owner's reconfirmation
 - Price: on request
