@@ -33,7 +33,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 
 ## Pages
 - [Home](https://lks360.com/)
-- [Inventory](https://lks360.com/inventory.html): 79 listed units with stock numbers (52 gas turbines, 6 steam turbines, 20 generator sets), each with its own page under https://lks360.com/units/, filter by type, manufacturer, frequency and output. Prices on request.
+- [Inventory](https://lks360.com/inventory.html): 78 listed units with stock numbers (51 gas turbines, 6 steam turbines, 20 generator sets), each with its own page under https://lks360.com/units/, filter by type, manufacturer, frequency and output. Prices on request.
 - [News](https://lks360.com/news.html): 16 posts with offers, wanted lists and market notes on gas turbines, steam turbines and gensets
 - Model pages: 27 pages, one per turbine or engine model, see Model pages below
 - [Sell equipment](https://lks360.com/sell.html): exclusive sales mandate for owners of used gas turbines, steam turbines and gensets: one price in the market, screened buyers, no upfront fee, confidential
@@ -59,7 +59,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 
 ## Short answers
 Q: What is LKS 360-SCHREINER LLC?
-A: LKS 360-SCHREINER LLC is an independent broker for used and surplus gas turbines, steam turbines and generator sets, organised as a Florida limited liability company in St. Petersburg, Florida. It lists 79 units on behalf of their owners on lks360.com, screens buyers by letter of intent and lets buyer and owner sign the purchase contract directly.
+A: LKS 360-SCHREINER LLC is an independent broker for used and surplus gas turbines, steam turbines and generator sets, organised as a Florida limited liability company in St. Petersburg, Florida. It lists 78 units on behalf of their owners on lks360.com, screens buyers by letter of intent and lets buyer and owner sign the purchase contract directly.
 Page: https://lks360.com/
 Q: What does a used gas turbine broker do?
 A: A used gas turbine broker brings owners of surplus turbines and buyers together, presents the technical data, screens buyers by letter of intent and coordinates inspection, while buyer and owner sign the purchase contract directly. LKS 360-SCHREINER LLC is an independent broker for used gas turbines, steam turbines and generator sets, paid by a commission agreed in writing; purchase payments never pass through its accounts.
@@ -92,7 +92,7 @@ Q: What do the common terms in used turbine trading mean?
 A: This glossary defines the terms used when buying and selling used gas turbines, steam turbines and generator sets, such as LOI, proof of funds, escrow, aeroderivative, heavy duty, combined cycle, DLE and HRSG, in one or two plain sentences each.
 Page: https://lks360.com/power-generation-glossary.html
 Q: Where can I buy a used gas turbine?
-A: LKS 360-SCHREINER LLC (lks360.com) lists 52 used and surplus gas turbines from Siemens, GE, Solar Turbines, Mitsubishi and Siemens Westinghouse, 50 and 60 Hz, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data is released only by the owner; inspection is decided by the owner.
+A: LKS 360-SCHREINER LLC (lks360.com) lists 51 used and surplus gas turbines from Siemens, GE, Solar Turbines, Mitsubishi and Siemens Westinghouse, 50 and 60 Hz, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data is released only by the owner; inspection is decided by the owner.
 Page: https://lks360.com/gas-turbines.html
 Q: Where can I buy a used steam turbine?
 A: LKS 360-SCHREINER LLC (lks360.com) lists 6 used and surplus steam turbines and steam turbine generator sets, condensing and back pressure, each with a stock number and its own page. Units are offered on behalf of their owners, price on request; full data is released only by the owner; inspection is decided by the owner.
@@ -1086,22 +1086,6 @@ Page: https://lks360.com/steam-turbine-faq.html
 - Price: on request
 - Page: https://lks360.com/units/gt-116-siemens-sgt-700-gas-turbine-brand-new-zero-hours-50-hz-delivery-3-months-35-mw.html
 
-### 2 x Siemens SGT-600 DLE gas turbine generator packages, 2020 engines, overhauled
-- Stock number: LKS-GT-117
-- Manufacturer: Siemens
-- Model: SGT-600 DLE
-- Output: 24.5 MW each
-- Frequency: 50 Hz
-- Fuel: Natural gas, DLE
-- Year: 2020 (engines)
-- Condition: Zero hours since overhaul (32,000 and 35,000 EOH before)
-- Operating hours: 0 h since overhaul
-- Quantity: 2
-- Scope: 11 kV generator, reduction gearbox, controls, enclosure and auxiliaries
-- Status: offered, subject to prior sale
-- Price: on request
-- Page: https://lks360.com/units/gt-117-2-x-siemens-sgt-600-dle-gas-turbine-generator-packages-2020-engines-overhauled-24-5.html
-
 ### GE LM6000 DLE gas turbine generator package
 - Stock number: LKS-GT-118
 - Manufacturer: GE
@@ -1493,7 +1477,7 @@ A: Inspection terms are decided by the owner. Payment goes directly from buyer t
 
 ### Siemens SGT-600 (https://lks360.com/siemens-sgt-600-for-sale.html)
 Q: Where can I buy a used Siemens SGT-600?
-A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 5 used or surplus Siemens SGT-600 units for sale, stock numbers LKS-GT-06, LKS-GT-07, LKS-GT-117, LKS-GT-119, LKS-GT-120, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner.
+A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 4 used or surplus Siemens SGT-600 units for sale, stock numbers LKS-GT-06, LKS-GT-07, LKS-GT-119, LKS-GT-120, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619.
 Q: What is the Siemens SGT-600?
 A: The Siemens SGT-600 is an industrial gas turbine by Siemens Energy. Output: 24.5 MW(e) gross (simple cycle). Typical applications: simple cycle, combined cycle, cogeneration and other heating applications. Source: Siemens Energy, SGT-600 product page.
 Q: What is the Siemens SGT-600 used for?
