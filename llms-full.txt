@@ -34,7 +34,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 ## Pages
 - [Home](https://lks360.com/)
 - [Inventory](https://lks360.com/inventory.html): 84 listed units with stock numbers (55 gas turbines, 6 steam turbines, 22 generator sets), each with its own page under https://lks360.com/units/, filter by type, manufacturer, frequency and output. Prices on request.
-- [News](https://lks360.com/news.html): 16 posts with offers, wanted lists and market notes on gas turbines, steam turbines and gensets
+- [News](https://lks360.com/news.html): 17 posts with offers, wanted lists and market notes on gas turbines, steam turbines and gensets
 - Model pages: 27 pages, one per turbine or engine model, see Model pages below
 - [Sell equipment](https://lks360.com/sell.html): exclusive sales mandate for owners of used gas turbines, steam turbines and gensets: one price in the market, screened buyers, no upfront fee, confidential
 - [Contact](https://lks360.com/contact.html): requirement form, email and phone
@@ -125,7 +125,7 @@ Q: Which data does a seller need from a buyer of a used steam turbine?
 A: Live steam pressure and temperature, steam mass flow, the required exhaust or back pressure, extraction pressures and flows, generator frequency and the site cooling conditions.
 Page: https://lks360.com/steam-turbine-faq.html
 
-## Units for sale, full data (updated 2026-12-29)
+## Units for sale, full data (updated 2026-12-30)
 
 ### 2 x Siemens Westinghouse W701DS gas turbine generator sets
 - Stock number: LKS-GT-01
@@ -1056,6 +1056,7 @@ Page: https://lks360.com/steam-turbine-faq.html
 - Condition: Dismantled, in seller's warehouse, subject to inspection
 - Quantity: 1
 - Scope: Generator, BBC exciter, FLENDER turbo reduction gear 8,196/1,500 rpm, BBC monitoring, VOITH hydraulic valve actuation; no prime mover
+- Region: Asia
 - Status: offered, subject to prior sale
 - Price: on request
 - Page: https://lks360.com/units/gt-115-bbc-synchronous-generator-26-9-mva-6-6-kv-50-hz-with-exciter-and-flender-reduction.html

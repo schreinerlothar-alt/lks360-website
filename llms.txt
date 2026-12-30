@@ -34,7 +34,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 ## Pages
 - [Home](https://lks360.com/)
 - [Inventory](https://lks360.com/inventory.html): 84 listed units with stock numbers (55 gas turbines, 6 steam turbines, 22 generator sets), each with its own page under https://lks360.com/units/, filter by type, manufacturer, frequency and output. Prices on request.
-- [News](https://lks360.com/news.html): 16 posts with offers, wanted lists and market notes on gas turbines, steam turbines and gensets
+- [News](https://lks360.com/news.html): 17 posts with offers, wanted lists and market notes on gas turbines, steam turbines and gensets
 - Model pages: 27 pages, one per turbine or engine model, see Model pages below
 - [Sell equipment](https://lks360.com/sell.html): exclusive sales mandate for owners of used gas turbines, steam turbines and gensets: one price in the market, screened buyers, no upfront fee, confidential
 - [Contact](https://lks360.com/contact.html): requirement form, email and phone
@@ -57,7 +57,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 - [Imprint](https://lks360.com/imprint.html)
 - [Privacy Policy](https://lks360.com/privacy.html)
 
-## Units for sale (stock list, updated 2026-12-29)
+## Units for sale (stock list, updated 2026-12-30)
 - [LKS-GT-01: 2 x Siemens Westinghouse W701DS gas turbine generator sets](https://lks360.com/units/gt-01-2-x-siemens-westinghouse-w701ds-gas-turbine-generator-sets-127-8-mw-each-255-6-mw-to.html): 127.8 MW each, 255.6 MW total, 50 Hz, Rebuilt, unused since rebuild. Price on request, subject to prior sale.
 - [LKS-GT-03: Siemens SGT-800 combined cycle blocks](https://lks360.com/units/gt-03-siemens-sgt-800-combined-cycle-blocks-53-mw-gt-plus-25-mw-st.html): 53 MW GT + 25 MW ST, 50 Hz, 2017, reserved. Price on request, subject to prior sale.
 - [LKS-GT-06: Siemens SGT-600 gas turbines, never fired](https://lks360.com/units/gt-06-siemens-sgt-600-gas-turbines-never-fired-24-5-mw.html): 24.5 MW, 2021-2022, New, never fired. Price on request, subject to prior sale.
@@ -189,6 +189,7 @@ Full text with all unit data and answers: https://lks360.com/llms-full.txt
 - [Wärtsilä 34SG vs Jenbacher J620](https://lks360.com/wartsila-34sg-vs-jenbacher-j620.html)
 
 ## News
+- [New Arrivals 30 December 2026: 6 x SGT-800, LM6000PC Sprint 50/60 Hz, LM2500+ DLE, Mars 100](https://lks360.com/news/new-arrivals-sgt-800-lm6000pc-sprint-lm2500-plus-mars-100-gensets-30-december-2026.html)
 - [New Arrivals 16 December 2026: 4 x Siemens SGT-800, 486 MW LM6000 combined cycle plant, Solar Taurus 60, Caterpillar 3516C](https://lks360.com/news/new-arrivals-sgt-800-lm6000-combined-cycle-taurus-60-cat-3516c-16-december-2026.html)
 - [New Arrivals 9 December 2026: SGT-800, SGT-700, LM6000 and gensets](https://lks360.com/news/new-arrivals-ft8-sgt-800-sgt-700-sgt-600-lm6000-gensets-9-december-2026.html)
 - [Wanted 6 December 2026: Siemens SGT-800, GE LM6000, Frame 5, SGT-600 and gas gensets for our buyers](https://lks360.com/news/wanted-6-december-2026-sgt-800-lm6000-frame-5-sgt-600-gas-gensets.html)
