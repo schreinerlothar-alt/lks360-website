@@ -1055,7 +1055,7 @@ Page: https://lks360.com/steam-turbine-faq.html
 - Year: 1983 (gear 2022)
 - Condition: Dismantled, in seller's warehouse, subject to inspection
 - Quantity: 1
-- Scope: Generator, BBC exciter, FLENDER turbo reduction gear 8,196/1,500 rpm, BBC monitoring, VOITH hydraulic valve actuation; no prime mover
+- Scope: Generator, BBC exciter, FLENDER turbo reduction gear 8,196/1,500 rpm, BBC monitoring, VOITH hydraulic valve actuation; priced by the seller as a set with a steam turbine, type and output not confirmed yet
 - Region: Asia
 - Status: offered, subject to prior sale
 - Price: on request
@@ -1106,13 +1106,13 @@ Page: https://lks360.com/steam-turbine-faq.html
 - Price: on request
 - Page: https://lks360.com/units/gs-45-16-x-wartsila-w20v34sg-gas-engine-generator-sets-used-128-mw-total.html
 
-### 35 x Yuchai diesel generator sets
+### 33 x Yuchai diesel generator sets
 - Stock number: LKS-GS-46
 - Manufacturer: Yuchai
 - Model: Diesel generator set
 - Fuel: Diesel
-- Condition: Immediate delivery
-- Quantity: 35
+- Condition: Used, commissioned 2024
+- Quantity: 33
 - Scope: Generator package with enclosure, radiator and cooling, exhaust and muffler, control and protection, battery and starting system, generator air circuit breaker; one unit per 20 ft container
 - Status: offered, subject to prior sale
 - Price: on request
