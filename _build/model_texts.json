@@ -812,15 +812,15 @@
     "faq": [
       [
         "What is the difference between the 7EA and the 9E?",
-        "The 7EA runs on 60 Hz grids and the 9E on 50 Hz grids. See the comparison page Frame 9E vs 7EA for manufacturer data side by side."
+        "The 7EA runs on 60 Hz grids and the 9E on 50 Hz grids. Our model comparison shows the manufacturer data of both side by side."
       ],
       [
-        "Is a 7EA suitable for the USA?",
-        "Yes. The 7EA is a 60 Hz gas turbine and fits the US grid without frequency conversion."
+        "Is a 7EA suitable for 60 Hz grids in the Americas?",
+        "Yes. The 7EA is a 60 Hz gas turbine and needs no frequency conversion there."
       ],
       [
         "What is the output of a GE 7EA?",
-        "GE Vernova states 90 MW in simple cycle for the current 7E.03 at 60 Hz. Older 7EA units carry lower ratings; the unit listed here is rated 76 to 85 MW by its owner."
+        "GE Vernova states 90 MW in simple cycle for the current 7E.03 at 60 Hz. Older 7EA units carry lower ratings."
       ],
       [
         "What does a used GE 7EA cost?",
@@ -1584,7 +1584,7 @@
     ]
   },
   "solar-centaur-40-for-sale": {
-    "intro": "The Centaur 40 is a small industrial gas turbine from Solar Turbines, a Caterpillar company, with one of the largest installed fleets in its class. It is used for power generation and for compressor and pump drive.",
+    "intro": "The Centaur 40 is a small industrial gas turbine from Solar Turbines, a Caterpillar company. It is used for power generation and for compressor and pump drive.",
     "uses": [
       "Generator sets for oil and gas sites",
       "Small cogeneration plants",
@@ -1603,7 +1603,7 @@
     "faq": [
       [
         "Is the Centaur 40 a good choice for small power needs?",
-        "The Centaur 40 is widely used for small loads in industry and oil and gas, and parts and service are available worldwide. Whether it fits depends on the site load and the fuel."
+        "The Centaur 40 is widely used for small loads in industry and oil and gas. Whether it fits depends on the site load and the fuel."
       ]
     ]
   },

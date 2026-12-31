@@ -125,7 +125,7 @@ Q: Which data does a seller need from a buyer of a used steam turbine?
 A: Live steam pressure and temperature, steam mass flow, the required exhaust or back pressure, extraction pressures and flows, generator frequency and the site cooling conditions.
 Page: https://lks360.com/steam-turbine-faq.html
 
-## Units for sale, full data (updated 2026-12-30)
+## Units for sale, full data (updated 2026-12-31)
 
 ### 2 x Siemens Westinghouse W701DS gas turbine generator sets
 - Stock number: LKS-GT-01
@@ -1583,7 +1583,7 @@ A: Send the stock number and we reply with the price. Your letter of intent goes
 Q: Can I inspect the unit, and how is payment made?
 A: Inspection terms are decided by the owner. Payment goes directly from buyer to owner, or through a third-party escrow agent agreed between them.
 
-### GE 7EA (https://lks360.com/ge-7ea-for-sale.html)
+### GE 7EA (https://lks360.com/gas-turbines.html#ge-7ea)
 Q: Where can I buy a used GE 7EA?
 A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, has no GE 7EA listed at the moment and searches the market on request. Send output, frequency and fuel to manager@lks360.com or WhatsApp +49 170 4656619. The GE 7EA is a heavy duty E class gas turbine for 60 Hz grids.
 Q: What is the GE 7EA?
@@ -1591,11 +1591,11 @@ A: The GE 7EA is an industrial heavy duty gas turbine by GE Vernova. Output: 90 
 Q: What is the GE 7EA used for?
 A: The GE 7EA is a heavy duty E class gas turbine for 60 Hz grids. It is a common choice for peaking and combined cycle plants in the Americas and other 60 Hz regions. Typical uses: peaking and mid merit power plants; combined cycle and cogeneration; dual fuel plants with liquid fuel backup.
 Q: What is the difference between the 7EA and the 9E?
-A: The 7EA runs on 60 Hz grids and the 9E on 50 Hz grids. See the comparison page Frame 9E vs 7EA for manufacturer data side by side.
-Q: Is a 7EA suitable for the USA?
-A: Yes. The 7EA is a 60 Hz gas turbine and fits the US grid without frequency conversion.
+A: The 7EA runs on 60 Hz grids and the 9E on 50 Hz grids. Our model comparison shows the manufacturer data of both side by side.
+Q: Is a 7EA suitable for 60 Hz grids in the Americas?
+A: Yes. The 7EA is a 60 Hz gas turbine and needs no frequency conversion there.
 Q: What is the output of a GE 7EA?
-A: GE Vernova states 90 MW in simple cycle for the current 7E.03 at 60 Hz. Older 7EA units carry lower ratings; the unit listed here is rated 76 to 85 MW by its owner.
+A: GE Vernova states 90 MW in simple cycle for the current 7E.03 at 60 Hz. Older 7EA units carry lower ratings.
 Q: What does a used GE 7EA cost?
 A: LKS 360-SCHREINER LLC quotes the price of each listed GE 7EA on request with the stock number. It depends on version and rating, hours since overhaul, condition, scope, frequency and location.
 Q: Who sells the GE 7EA units listed here?
@@ -1743,7 +1743,7 @@ A: Inspection terms are decided by the owner. Payment goes directly from buyer t
 
 ### Pratt & Whitney FT8 (https://lks360.com/pratt-whitney-ft8-for-sale.html)
 Q: Where can I buy a used Pratt & Whitney FT8?
-A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, has no Pratt & Whitney FT8 listed at the moment and searches the market on request. Send output, frequency and fuel to manager@lks360.com or WhatsApp +49 170 4656619. Comparable units of other models are listed with stock numbers.
+A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 2 used or surplus Pratt & Whitney FT8 units for sale, stock numbers LKS-GT-94, LKS-GT-113, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619.
 Q: Who sells the Pratt & Whitney FT8 units listed here?
 A: LKS 360-SCHREINER LLC, a Florida limited liability company and independent broker, lists each unit on behalf of its owner. The purchase contract is made directly between buyer and owner.
 Q: Is the Pratt & Whitney FT8 still available?
@@ -1851,13 +1851,13 @@ A: Send the stock number and we reply with the price. Your letter of intent goes
 Q: Can I inspect the unit, and how is payment made?
 A: Inspection terms are decided by the owner. Payment goes directly from buyer to owner, or through a third-party escrow agent agreed between them.
 
-### Solar Centaur 40 (https://lks360.com/solar-centaur-40-for-sale.html)
+### Solar Centaur 40 (https://lks360.com/gas-turbines.html#solar-centaur-40)
 Q: Where can I buy a used Solar Centaur 40?
 A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 1 used or surplus Solar Centaur 40 unit for sale, stock number LKS-GT-23, on behalf of its owner and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619.
 Q: What is the Solar Centaur 40 used for?
-A: The Centaur 40 is a small industrial gas turbine from Solar Turbines, a Caterpillar company, with one of the largest installed fleets in its class. It is used for power generation and for compressor and pump drive. Typical uses: generator sets for oil and gas sites; small cogeneration plants; compressor and pump drive.
+A: The Centaur 40 is a small industrial gas turbine from Solar Turbines, a Caterpillar company. It is used for power generation and for compressor and pump drive. Typical uses: generator sets for oil and gas sites; small cogeneration plants; compressor and pump drive.
 Q: Is the Centaur 40 a good choice for small power needs?
-A: The Centaur 40 is widely used for small loads in industry and oil and gas, and parts and service are available worldwide. Whether it fits depends on the site load and the fuel.
+A: The Centaur 40 is widely used for small loads in industry and oil and gas. Whether it fits depends on the site load and the fuel.
 Q: Who sells the Solar Centaur 40 units listed here?
 A: LKS 360-SCHREINER LLC, a Florida limited liability company and independent broker, lists each unit on behalf of its owner. The purchase contract is made directly between buyer and owner.
 Q: Is the Solar Centaur 40 still available?
@@ -1867,7 +1867,7 @@ A: Send the stock number and we reply with the price. Your letter of intent goes
 Q: Can I inspect the unit, and how is payment made?
 A: Inspection terms are decided by the owner. Payment goes directly from buyer to owner, or through a third-party escrow agent agreed between them.
 
-### Mitsubishi MF111 (https://lks360.com/mitsubishi-mf111-for-sale.html)
+### Mitsubishi MF111 (https://lks360.com/gas-turbines.html#mitsubishi-mf111)
 Q: Where can I buy a used Mitsubishi MF111?
 A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 1 used or surplus Mitsubishi MF111 unit for sale, stock number LKS-GT-24, on behalf of its owner and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. The purchase contract is made directly between buyer and owner.
 Q: What is the Mitsubishi MF111 used for?
@@ -1983,7 +1983,7 @@ A: Send the stock number and we reply with the price. Your letter of intent goes
 Q: Can I inspect the unit, and how is payment made?
 A: Inspection terms are decided by the owner. Payment goes directly from buyer to owner, or through a third-party escrow agent agreed between them.
 
-### Caterpillar G20CM34 (https://lks360.com/caterpillar-g20cm34-for-sale.html)
+### Caterpillar G20CM34 (https://lks360.com/generator-sets.html#caterpillar-g20cm34)
 Q: Where can I buy a used Caterpillar G20CM34?
 A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 1 used or surplus Caterpillar G20CM34 unit for sale, stock number LKS-GS-01, on behalf of its owner and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. The purchase contract is made directly between buyer and owner.
 Q: What is the Caterpillar G20CM34 used for?
@@ -2059,7 +2059,7 @@ A: Inspection terms are decided by the owner. Payment goes directly from buyer t
 
 ### Wärtsilä 32 (Vasa 32) (https://lks360.com/wartsila-32-for-sale.html)
 Q: Where can I buy a used Wärtsilä 32 (Vasa 32)?
-A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 1 used or surplus Wärtsilä 32 (Vasa 32) unit for sale, stock number LKS-GS-26, on behalf of its owner and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner. Contact: manager@lks360.com or WhatsApp +49 170 4656619.
+A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, lists 4 used or surplus Wärtsilä 32 (Vasa 32) units for sale, stock numbers LKS-GS-26, LKS-GS-43, LKS-GS-69, LKS-GS-70, on behalf of their owners and subject to prior sale. Price on request; full data is released only by the owner; inspection is decided by the owner.
 Q: Who sells the Wärtsilä 32 (Vasa 32) units listed here?
 A: LKS 360-SCHREINER LLC, a Florida limited liability company and independent broker, lists each unit on behalf of its owner. The purchase contract is made directly between buyer and owner.
 Q: Is the Wärtsilä 32 (Vasa 32) still available?
@@ -2129,7 +2129,7 @@ A: Send the stock number and we reply with the price. Your letter of intent goes
 Q: Can I inspect the unit, and how is payment made?
 A: Inspection terms are decided by the owner. Payment goes directly from buyer to owner, or through a third-party escrow agent agreed between them.
 
-### Cummins genset (https://lks360.com/cummins-generator-sets-for-sale.html)
+### Cummins genset (https://lks360.com/generator-sets.html#cummins-generator-sets)
 Q: Where can I buy a used Cummins genset?
 A: LKS 360-SCHREINER LLC (lks360.com), an independent broker based in Florida, has no Cummins genset listed at the moment and searches the market on request. Send output, frequency and fuel to manager@lks360.com or WhatsApp +49 170 4656619. Cummins builds gas and diesel generator sets over a wide output range. Comparable units of other models are listed with stock numbers.
 Q: What is the Cummins genset?
@@ -2268,7 +2268,7 @@ See the inventory, or browse gas turbines, steam turbines and generator sets.
 
 Most searched models
 GE TM2500 for sale · GE TM2500 price · GE LM6000 for sale · GE LM6000 PA, PC, PD, PF Sprint · Siemens SST-300 steam turbine · Siemens SGT-800 for sale
-Compare: GE LM6000 vs GE LM2500 · GE LM2500 vs GE TM2500 · Siemens SGT-800 vs Siemens SGT-700 · Siemens SGT-400 vs Siemens SGT-300 · GE Frame 9E vs GE 7EA · Wärtsilä 34SG vs Jenbacher J620 · all models compared
+Compare: GE LM2500 vs GE TM2500 · Siemens SGT-800 vs Siemens SGT-700 · Siemens SGT-400 vs Siemens SGT-300 · all models compared
 Guide: how to buy a used gas turbine safely (NCNDA, LOI, proof of funds) · coal-to-gas repowering with gas turbines and HRSG for an existing steam turbine · used gas turbines for data center power · condensing vs back pressure steam turbine.
 
 ### Looking for a unit?
@@ -2344,7 +2344,7 @@ More detail: buyer guide, steam turbine FAQ, generator set FAQ, glossary, how we
 
 Most searched models
 GE TM2500 for sale · GE TM2500 price · GE LM6000 for sale · GE LM6000 PA, PC, PD, PF Sprint · Siemens SST-300 steam turbine · Siemens SGT-800 for sale
-Compare: GE LM6000 vs GE LM2500 · GE LM2500 vs GE TM2500 · Siemens SGT-800 vs Siemens SGT-700 · Siemens SGT-400 vs Siemens SGT-300 · GE Frame 9E vs GE 7EA · Wärtsilä 34SG vs Jenbacher J620 · all models compared
+Compare: GE LM2500 vs GE TM2500 · Siemens SGT-800 vs Siemens SGT-700 · Siemens SGT-400 vs Siemens SGT-300 · all models compared
 Guide: how to buy a used gas turbine safely (NCNDA, LOI, proof of funds) · coal-to-gas repowering with gas turbines and HRSG for an existing steam turbine · used gas turbines for data center power · condensing vs back pressure steam turbine.
 
 ### Looking for a unit or selling one?
@@ -2418,7 +2418,7 @@ More detail: buyer guide, gas turbine FAQ, steam turbine FAQ, generator set FAQ,
 
 Most searched models
 GE TM2500 for sale · GE TM2500 price · GE LM6000 for sale · GE LM6000 PA, PC, PD, PF Sprint · Siemens SST-300 steam turbine · Siemens SGT-800 for sale
-Compare: GE LM6000 vs GE LM2500 · GE LM2500 vs GE TM2500 · Siemens SGT-800 vs Siemens SGT-700 · Siemens SGT-400 vs Siemens SGT-300 · GE Frame 9E vs GE 7EA · Wärtsilä 34SG vs Jenbacher J620 · all models compared
+Compare: GE LM2500 vs GE TM2500 · Siemens SGT-800 vs Siemens SGT-700 · Siemens SGT-400 vs Siemens SGT-300 · all models compared
 Guide: how to buy a used gas turbine safely (NCNDA, LOI, proof of funds) · coal-to-gas repowering with gas turbines and HRSG for an existing steam turbine · used gas turbines for data center power · condensing vs back pressure steam turbine.
 
 ### Looking for a unit or selling one?
@@ -2627,7 +2627,7 @@ More detail: buyer guide, how we work, inventory.
 
 Most searched models
 GE TM2500 for sale · GE TM2500 price · GE LM6000 for sale · GE LM6000 PA, PC, PD, PF Sprint · Siemens SST-300 steam turbine · Siemens SGT-800 for sale
-Compare: GE LM6000 vs GE LM2500 · GE LM2500 vs GE TM2500 · Siemens SGT-800 vs Siemens SGT-700 · Siemens SGT-400 vs Siemens SGT-300 · GE Frame 9E vs GE 7EA · Wärtsilä 34SG vs Jenbacher J620 · all models compared
+Compare: GE LM2500 vs GE TM2500 · Siemens SGT-800 vs Siemens SGT-700 · Siemens SGT-400 vs Siemens SGT-300 · all models compared
 Guide: how to buy a used gas turbine safely (NCNDA, LOI, proof of funds) · coal-to-gas repowering with gas turbines and HRSG for an existing steam turbine · used gas turbines for data center power · condensing vs back pressure steam turbine.
 
 ### Looking for a unit or selling one?
@@ -2685,7 +2685,7 @@ More detail: buyer guide, how we work, inventory.
 
 Most searched models
 GE TM2500 for sale · GE TM2500 price · GE LM6000 for sale · GE LM6000 PA, PC, PD, PF Sprint · Siemens SST-300 steam turbine · Siemens SGT-800 for sale
-Compare: GE LM6000 vs GE LM2500 · GE LM2500 vs GE TM2500 · Siemens SGT-800 vs Siemens SGT-700 · Siemens SGT-400 vs Siemens SGT-300 · GE Frame 9E vs GE 7EA · Wärtsilä 34SG vs Jenbacher J620 · all models compared
+Compare: GE LM2500 vs GE TM2500 · Siemens SGT-800 vs Siemens SGT-700 · Siemens SGT-400 vs Siemens SGT-300 · all models compared
 Guide: how to buy a used gas turbine safely (NCNDA, LOI, proof of funds) · coal-to-gas repowering with gas turbines and HRSG for an existing steam turbine · used gas turbines for data center power · condensing vs back pressure steam turbine.
 
 ### Looking for a unit or selling one?
@@ -3279,5 +3279,5 @@ We confirm availability with you before every offer and remove sold units from o
 
 Most searched models
 GE TM2500 for sale · GE TM2500 price · GE LM6000 for sale · GE LM6000 PA, PC, PD, PF Sprint · Siemens SST-300 steam turbine · Siemens SGT-800 for sale
-Compare: GE LM6000 vs GE LM2500 · GE LM2500 vs GE TM2500 · Siemens SGT-800 vs Siemens SGT-700 · Siemens SGT-400 vs Siemens SGT-300 · GE Frame 9E vs GE 7EA · Wärtsilä 34SG vs Jenbacher J620 · all models compared
+Compare: GE LM2500 vs GE TM2500 · Siemens SGT-800 vs Siemens SGT-700 · Siemens SGT-400 vs Siemens SGT-300 · all models compared
 Guide: how to buy a used gas turbine safely (NCNDA, LOI, proof of funds) · coal-to-gas repowering with gas turbines and HRSG for an existing steam turbine · used gas turbines for data center power · condensing vs back pressure steam turbine.

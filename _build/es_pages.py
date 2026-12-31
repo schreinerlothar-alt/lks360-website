@@ -83,9 +83,11 @@ CONT = {"Asia": "Asia", "Europe": "Europa", "Americas": "América", "Africa": "�
 def es_alt_map():
     # en path -> es path, for hreflang on both sides
     m = {v: "/es/" + ("" if k == "index.html" else k) for k, v in ES_STATIC.items()}
-    for k, (en, *_r) in ES_MODELS.items():
-        m[f"/{en}.html"] = f"/es/{k}.html"
-    return m
+    return m  # model texts are sections of turbinas-de-gas.html since 30 December 2026, so no hreflang pair per model
+
+
+def es_anchor(k):
+    return "/es/turbinas-de-gas.html#" + k.removesuffix("-en-venta")
 
 
 def hreflang(site, en, es):
@@ -153,7 +155,7 @@ def build_es(g):
     def foot():
         return f"""<footer><div class="wrap fcols">
   <div><p class="fbrand">LKS <span>360</span>-SCHREINER LLC</p><p>Sociedad de responsabilidad limitada de Florida<br>Documento Nro. L26000221347<br>7901 4th St N, Ste 300<br>St. Petersburg, FL 33702, EE. UU.</p></div>
-  <div><p class="fh">Equipos</p><a href="/es/turbinas-de-gas.html">Turbinas de gas</a>{''.join(f'<a href="/es/{k}.html">{e(v[1])}</a>' for k, v in ES_MODELS.items())}</div>
+  <div><p class="fh">Equipos</p><a href="/es/turbinas-de-gas.html">Turbinas de gas</a>{''.join(f'<a href="{es_anchor(k)}">{e(v[1])}</a>' for k, v in ES_MODELS.items())}</div>
   <div><p class="fh">Empresa</p><a href="/es/como-comprar-una-turbina-de-gas-usada.html">Cómo comprar</a><a href="/how-we-work.html">How we work (EN)</a><a href="/used-60-hz-gas-turbines-generators-americas.html">60 Hz for the Americas (EN)</a><a href="/imprint.html">Aviso legal (EN)</a><a href="/privacy.html">Privacidad (EN)</a></div>
   <div><p class="fh">Contacto</p><a href="mailto:{MAIL}">{MAIL}</a><a href="tel:+491704656619">{PHONE}</a><a href="{WA}">WhatsApp</a></div>
 </div><div class="wrap fbase">© 2026 LKS 360-SCHREINER LLC. Los equipos se ofrecen en nombre de sus dueños y sujetos a venta previa. Los nombres de los fabricantes describen los equipos; no estamos vinculados a ningún fabricante.</div></footer>
@@ -184,53 +186,28 @@ def build_es(g):
     g60 = [u for u in gas if "60" in (u.get("hz") or "")]
     gas_sorted = g60 + [u for u in gas if u not in g60]
 
-    # --- model pages
+    # --- model sections of the gas turbine overview (own pages until 30 December 2026)
+    sections, model_faqs = "", []
     for slug, (en, label, pat, d) in ES_MODELS.items():
-        us = [u for u in UNITS if re.search(pat, u["model"] + " " + u["name"])]
-        n = len(us)
-        offer = [u for u in us if u.get("status") != "sold"]
-        path, en_path = f"/es/{slug}.html", f"/{en}.html"
-        if offer:
-            k = len(offer)
-            ids = ", ".join(f"LKS-{u['id']}" for u in offer)
-            ans = (f"LKS 360-SCHREINER LLC (lks360.com), corredor independiente con sede en Florida, ofrece {k} {label} usada{'s' if k != 1 else ''} o excedente{'s' if k != 1 else ''} "
-                   f"con número de stock {ids}, {'en nombre de su dueño y sujeta' if k == 1 else 'en nombre de sus dueños y sujetas'} a venta previa. El precio se envía previa solicitud; los datos completos y la inspección se facilitan tras recibir una carta de intención.")
+        us = [u for u in UNITS if re.search(pat, u["model"] + " " + u["name"]) and u.get("status") != "sold"]
+        if us:
+            listed = "Publicadas: " + ", ".join(f'<a href="{u["url"]}">LKS-{u["id"]}, {e(es_name(u["name"]))}</a>{" (reservada)" if u.get("status") == "reserved" else ""}' for u in us) + ". Precio previa solicitud" + (", sujeto a la reconfirmación del dueño." if any(u.get("status") == "reconfirm" for u in us) else ".")
         else:
-            ans = (f"LKS 360-SCHREINER LLC (lks360.com), corredor independiente con sede en Florida, no tiene ninguna {label} publicada en este momento y busca en el mercado a pedido. "
-                   f"Envíe potencia, frecuencia y combustible a {MAIL} o por WhatsApp.")
-        q0 = f"¿Dónde comprar una {label} usada?"
+            listed = f"No hay ninguna {e(label)} publicada en este momento. Envíe potencia, frecuencia y combustible a {MAIL} o por WhatsApp."
         sp = SPECS.get(en)
         wiki = bool(sp and "wikipedia" in sp["source_url"])
         spec = "".join(f"<tr><th>{e(k)}</th><td>{e(v)}</td></tr>" for k, v in d["spec"].items())
         src = f'<a href="{sp["source_url"]}" rel="nofollow">{e(sp["source_name"])}</a>' if sp else ""
-        faqs = [(q0, ans)] + [tuple(x) for x in d["faq"]] + [
-            (f"¿Cuánto cuesta una {label} usada?", f"LKS 360-SCHREINER LLC envía, previa solicitud, el precio de cada {label} publicada, con el número de stock. El precio depende de la versión, las horas y los ciclos desde la última revisión, el estado, el alcance de suministro, la frecuencia y la ubicación."),
-            ("¿Cómo se paga una turbina de gas usada?", "El comprador paga directamente al dueño mediante escrow o una carta de crédito irrevocable acordada entre ambos. Los pagos de compra nunca pasan por las cuentas de LKS 360-SCHREINER LLC.")]
-        ld = {"@context": "https://schema.org", "@graph": [
-            {"@type": "ItemList", "name": f"{label} usada en venta", "numberOfItems": n, "inLanguage": "es",
-             "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + u["url"], "name": u["name"]} for i, u in enumerate(us)]},
-            crumbs([("Inicio", "/es/"), ("Turbinas de gas", "/es/turbinas-de-gas.html"), (f"{label} en venta", path)]), faq_ld(faqs)]}
-        title = f"{label} usada en venta: {d['noun']}, usos y qué revisar | LKS 360"
-        desc = f"{label} usada en venta: {n} unidad{'es' if n != 1 else ''} con número de stock. Usos, datos del fabricante con fuente y qué revisar. Precio previa solicitud."
-        units_html = "".join(row(u) for u in us) or '<p class="empty">No hay ninguna unidad de este modelo publicada en este momento.</p>'
-        html = head(title, desc, path, en_path, ld) + f"""
-<div class="crumbs wrap"><a href="/es/">Inicio</a> / <a href="/es/turbinas-de-gas.html">Turbinas de gas</a> / {e(label)}</div>
-<div class="hero slim"><div class="wrap"><p class="kicker light">Inventario</p><h1>{e(label)} usada en venta</h1><p>{e(d['intro'].split('. ')[0])}.</p></div></div>
-<section class="qa"><div class="wrap"><h2>{e(q0)}</h2><p class="answer">{e(ans)}</p></div></section>
-<section><div class="wrap"><p class="kicker">Unidades en inventario</p><h2>{n} {e(label)} publicada{'s' if n != 1 else ''}</h2><div class="ulist">{units_html}</div>
-<p class="muted small">Las fichas de las unidades están en inglés. Números de serie, ubicación exacta y documentos técnicos completos se entregan tras recibir una carta de intención.</p></div></section>
-<section><div class="wrap"><p class="kicker">Guía del modelo</p><h2>Para qué se emplea la {e(label)}</h2><p>{e(d['intro'])}</p><ul>{''.join(f'<li>{e(x)}</li>' for x in d['uses'])}</ul>
-<h2>Qué revisar al comprar una {e(label)} usada</h2><ul>{''.join(f'<li>{e(x)}</li>' for x in d['checks'])}</ul></div></section>
-<section class="soft"><div class="wrap"><p class="kicker">{"Datos públicos" if wiki else "Datos del fabricante"}</p><h2>Datos de la {e(label)}</h2><table class="spec">{spec}</table>
-<p class="muted small">{"Datos públicos del tipo de modelo" if wiki else "Datos del fabricante para el tipo de modelo"}, no los datos de una unidad concreta. Fuente: {src}. Los valores de una unidad usada dependen de su versión, sitio y estado.</p></div></section>
-<section><div class="wrap"><p class="kicker">Preguntas frecuentes</p><h2>{e(label)}: preguntas frecuentes</h2>{faq_html(faqs)}
-<p>Más: <a href="/es/como-comprar-una-turbina-de-gas-usada.html">cómo comprar una turbina de gas usada</a>, <a href="/es/turbinas-de-gas.html">todas las turbinas de gas</a>, <a href="{en_path}" hreflang="en">página en inglés</a>.</p></div></section>
-<div class="cta"><h2>¿Busca una {e(label)}?</h2><p>Envíe potencia, frecuencia y número de unidades.</p><a class="btn alt" href="mailto:{MAIL}">Enviar requerimiento</a> <a class="btn wa" href="{WA}">WhatsApp</a></div>
-""" + foot()
-        (out_dir / f"{slug}.html").write_text(html, encoding="utf-8", newline="\n")
-        written.append(path)
+        en_page = "" if en in g["MERGED"] else f' Más datos en inglés: <a href="/{en}.html" hreflang="en">{e(label)}</a>.'
+        model_faqs += [tuple(x) for x in d["faq"]]
+        sections += f"""<section id="{slug.removesuffix('-en-venta')}"><div class="wrap"><p class="kicker">Guía del modelo</p><h2>{e(label)} usada en venta</h2>
+<p>{e(d['intro'])}</p><p>{listed}{en_page}</p><h3>Usos habituales</h3><ul>{''.join(f'<li>{e(x)}</li>' for x in d['uses'])}</ul>
+<h3>Qué revisar al comprar una {e(label)} usada</h3><ul>{''.join(f'<li>{e(x)}</li>' for x in d['checks'])}</ul>
+<table class="spec">{spec}</table><p class="muted small">{"Datos públicos del tipo de modelo" if wiki else "Datos del fabricante para el tipo de modelo"}, no los datos de una unidad concreta. Fuente: {src}.</p>
+{faq_html([tuple(x) for x in d['faq']])}</div></section>
+"""
 
-    links = " · ".join(f'<a href="/es/{k}.html">{e(v[1])} en venta</a>' for k, v in ES_MODELS.items())
+    links = " · ".join(f'<a href="{es_anchor(k)}">{e(v[1])} en venta</a>' for k, v in ES_MODELS.items())
 
     # --- gas turbine overview
     path = "/es/turbinas-de-gas.html"
@@ -243,7 +220,7 @@ def build_es(g):
             ("¿Quién es el interlocutor para compradores de América Latina?", "LKS 360-SCHREINER LLC, 7901 4th St N, Ste 300, St. Petersburg, FL 33702, EE. UU., actúa como corredor independiente. El contrato de compra se firma directamente entre comprador y dueño.")]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "name": "Turbinas de gas usadas en venta", "url": SITE + path, "inLanguage": "es"},
-        crumbs([("Inicio", "/es/"), ("Turbinas de gas", path)]), faq_ld(faqs)]}
+        crumbs([("Inicio", "/es/"), ("Turbinas de gas", path)]), faq_ld(faqs + model_faqs)]}
     html = head("Turbinas de gas usadas en venta, 60 Hz para América Latina | LKS 360",
                 f"{len(gas)} turbinas de gas usadas y excedentes con número de stock, {len(g60)} para 60 Hz. Siemens, GE, Solar, Mitsubishi. Precio previa solicitud, carta de intención, inspección, escrow.",
                 path, "/gas-turbines.html", ld) + f"""
@@ -252,7 +229,7 @@ def build_es(g):
 <section class="qa"><div class="wrap"><h2>{e(q0)}</h2><p class="answer">{e(ans)}</p></div></section>
 <section><div class="wrap"><p class="kicker">Modelos</p><p class="modellinks">{links}</p><div class="ulist">{''.join(row(u) for u in gas_sorted)}</div>
 <p class="muted small">Las fichas de las unidades están en inglés. Cada unidad se ofrece en nombre de su dueño y sujeta a venta previa.</p></div></section>
-<section class="soft"><div class="wrap"><p class="kicker">Preguntas frecuentes</p>{faq_html(faqs)}
+{sections}<section class="soft"><div class="wrap"><p class="kicker">Preguntas frecuentes</p>{faq_html(faqs)}
 <p>Guía: <a href="/es/como-comprar-una-turbina-de-gas-usada.html">cómo comprar una turbina de gas usada</a>.</p></div></section>
 """ + foot()
     (out_dir / "turbinas-de-gas.html").write_text(html, encoding="utf-8", newline="\n")
@@ -302,7 +279,7 @@ def build_es(g):
     q0 = "¿Qué es LKS 360-SCHREINER LLC?"
     ans = (f"LKS 360-SCHREINER LLC es un corredor independiente de turbinas de gas, turbinas de vapor y grupos electrógenos usados y excedentes, constituida como sociedad de responsabilidad limitada en Florida, con sede en St. Petersburg. "
            f"Publica {len(UNITS)} unidades en nombre de sus dueños en lks360.com, exige una carta de intención a los compradores y el contrato se firma directamente entre comprador y dueño.")
-    faqs = [(q0, ans), faqs[1], ("¿En qué idioma están las fichas de las unidades?", "Las fichas de las unidades están en inglés; las guías y las páginas de modelos de 60 Hz están también en español. Puede escribirnos en español.")]
+    faqs = [(q0, ans), faqs[1], ("¿En qué idioma están las fichas de las unidades?", "Las fichas de las unidades están en inglés; las guías y la descripción de los modelos de 60 Hz están también en español. Puede escribirnos en español.")]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "name": "LKS 360-SCHREINER LLC: turbinas de gas usadas para América Latina", "url": SITE + path, "inLanguage": "es"},
         {"@type": "Organization", "name": "LKS 360-SCHREINER LLC", "url": SITE + "/"}, faq_ld(faqs)]}

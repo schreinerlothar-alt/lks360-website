@@ -393,7 +393,7 @@ def unit_direct(u):
 
 
 def unit_model(u):
-    for m in MODELS:
+    for m in ALL_MODELS:
         if re.search(m[2], u["model"] + " " + u["name"]):
             return m
     return None
@@ -574,7 +574,7 @@ MODELS = [
      "Siemens SGT-400 industrial gas turbines, offered on behalf of their owners."),
     ("siemens-sgt-300-for-sale", "Siemens SGT-300", r"SGT-300",
      "Siemens SGT-300 industrial gas turbines, offered on behalf of their owners."),
-    ("pratt-whitney-ft8-for-sale", "Pratt & Whitney FT8", r"FT8",
+    ("pratt-whitney-ft8-for-sale", "Pratt & Whitney FT8", r"FT8",
      "Pratt & Whitney FT8 aeroderivative gas turbines and twin packs, offered on behalf of their owners."),
     ("siemens-sgt-100-for-sale", "Siemens SGT-100", r"SGT-100",
      "Siemens SGT-100 industrial gas turbine generator sets, offered on behalf of their owners."),
@@ -608,7 +608,7 @@ MODELS = [
      "Caterpillar G3520 gas generator sets, offered on behalf of their owners.", "genset"),
     ("wartsila-34sg-for-sale", "Wärtsilä 34SG", r"34SG",
      "Wärtsilä 34SG gas engine power plants, offered on behalf of their owners.", "genset"),
-    ("wartsila-32-for-sale", "Wärtsilä 32 (Vasa 32)", r"Vasa\s*\d*V?32",
+    ("wartsila-32-for-sale", "Wärtsilä 32 (Vasa 32)", r"Vasa\s*\d*V?32|W\d+V32(?!/)|\b\dR32\b",
      "Wärtsilä 32 and Vasa 32 diesel and HFO generator sets and power plants, offered on behalf of their owners.", "genset"),
     ("man-32-40-for-sale", "MAN 32/40", r"32/40",
      "MAN B&W 32/40 diesel generator sets, offered on behalf of their owners.", "genset"),
@@ -619,6 +619,12 @@ MODELS = [
     ("cummins-generator-sets-for-sale", "Cummins genset", r"Cummins",
      "Cummins gas and diesel generator sets, offered on behalf of their owners.", "genset"),
 ]
+# Merged 30 December 2026 (Lothar "Ja, umsetzen"): no own page any more, but an own section on the category page.
+# Reason: Google crawled these near-identical pages and did not index them; Perplexity does not cite them.
+# Old addresses forward to the section, see _build/redirects.json.
+ALL_MODELS = MODELS
+MERGED = {"ge-7ea-for-sale", "solar-centaur-40-for-sale", "mitsubishi-mf111-for-sale", "caterpillar-g20cm34-for-sale", "cummins-generator-sets-for-sale"}
+MODELS = [m for m in ALL_MODELS if m[0] not in MERGED]
 
 
 # Example photos of the model type from Wikimedia Commons (free licences). Not the unit offered; credited on the page.
@@ -656,7 +662,7 @@ def example_fig(slugname):
 
 
 def example_for_unit(u):
-    for m in MODELS:
+    for m in ALL_MODELS:
         if m[0] in EXAMPLES and re.search(m[2], u["model"] + " " + u["name"]):
             return example_fig(m[0])
     return "", None
@@ -752,7 +758,7 @@ def model_guide(slugname, label):
     checks = "".join(f"<li>{e(x)}</li>" for x in t["checks"])
     rows = ""
     for nb in [slugname] + t.get("neighbours", []):
-        info = next((m for m in MODELS if m[0] == nb), None)
+        info = next((m for m in ALL_MODELS if m[0] == nb), None)
         if not info:
             continue
         sp = SPECS.get(nb)
@@ -761,7 +767,7 @@ def model_guide(slugname, label):
         name = e(info[1]) if nb == slugname else f'<a href="/{nb}.html">{e(info[1])}</a>'
         cnt = len([u for u in UNITS if re.search(info[2], u["model"] + " " + u["name"])])
         rows += f"<tr><th>{name}</th><td>{cell}</td><td>{cnt}</td><td>{src}</td></tr>"
-    cmp = "".join(f'<li><a href="/{c[0]}.html">{e(_MINFO[c[1]][0])} vs {e(_MINFO[c[2]][0])}</a></li>' for c in COMPARE if slugname in (c[1], c[2]))
+    cmp = "".join(f'<li><a href="/{c[0]}.html">{e(_MINFO[c[1]][0])} vs {e(_MINFO[c[2]][0])}</a></li>' for c in COMPARE + MERGED_COMPARE if slugname in (c[1], c[2]))
     cmp = f"<p>Direct comparison:</p><ul>{cmp}</ul>" if cmp else ""
     return f"""<section><div class="wrap">
   <p class="kicker">Model guide</p>
@@ -1053,6 +1059,7 @@ def patch_static(path):
     if _p in ES_ALT:
         t = t.replace("</head>", "<!--HREFLANG-->" + hreflang(SITE, _p, ES_ALT[_p]) + "<!--/HREFLANG-->\n</head>", 1)
     t = add_popular(t, path.name)
+    t = add_merged(t, path.name)
     t = add_answer(t, path.name)
     t = re.sub(r"<header>.*?</header>", lambda m: header(), t, count=1, flags=re.S)
     t = re.sub(r'\s*<a class="wafloat".*?</a>', "", t, flags=re.S)
@@ -1133,15 +1140,18 @@ def hz_page():
 
 
 COMPARE = [
-    ("ge-lm6000-vs-lm2500", "ge-lm6000-for-sale", "ge-lm2500-for-sale"),
     ("ge-lm2500-vs-tm2500", "ge-lm2500-for-sale", "ge-tm2500-for-sale"),
     ("siemens-sgt-800-vs-sgt-700", "siemens-sgt-800-for-sale", "siemens-sgt-700-for-sale"),
     ("siemens-sgt-400-vs-sgt-300", "siemens-sgt-400-for-sale", "siemens-sgt-300-for-sale"),
+]
+# Sections of the overview page instead of own pages (30 December 2026, same reason as MERGED).
+MERGED_COMPARE = [
+    ("ge-lm6000-vs-lm2500", "ge-lm6000-for-sale", "ge-lm2500-for-sale"),
     ("ge-frame-9e-vs-7ea", "ge-frame-9e-for-sale", "ge-7ea-for-sale"),
     ("wartsila-34sg-vs-jenbacher-j620", "wartsila-34sg-for-sale", "jenbacher-j620-for-sale"),
 ]
 CMP_SLUG = "power-generation-equipment-models-compared"
-_MINFO = {m[0]: (m[1], m[2], m[4] if len(m) > 4 else "gas") for m in MODELS}
+_MINFO = {m[0]: (m[1], m[2], m[4] if len(m) > 4 else "gas") for m in ALL_MODELS}
 _FIELDS = [("Type", "type"), ("Manufacturer", "manufacturer"), ("Output", "output"), ("Frequency", "frequency"),
            ("Fuel", "fuel"), ("Applications", "applications")]
 
@@ -1153,6 +1163,52 @@ def _units_of(slugname):
 
 def _src(s):
     return f'<a href="{s["source_url"]}" rel="nofollow">{e(s["source_name"])}</a>'
+
+
+def compare_section(slug, a, b):
+    sa, sb = SPECS[a], SPECS[b]
+    la, lb = _MINFO[a][0], _MINFO[b][0]
+    rows = "".join(f"<tr><th>{k}</th><td>{e(sa[f]) or '<span class=muted>not stated</span>'}</td><td>{e(sb[f]) or '<span class=muted>not stated</span>'}</td></tr>" for k, f in _FIELDS)
+    rows += f"<tr><th>Source</th><td>{_src(sa)}</td><td>{_src(sb)}</td></tr>"
+    diff = " ".join(TEXTS[x]["diff"] for x in (a, b) if TEXTS.get(x))
+    return (f'<section class="soft" id="{slug}"><div class="wrap"><h2>{e(la)} vs {e(lb)}</h2><p>{e(diff)}</p>'
+            f'<div class="tablewrap"><table class="spec cmp"><thead><tr><th></th><th><a href="/{a}.html">{e(la)}</a></th><th><a href="/{b}.html">{e(lb)}</a></th></tr></thead><tbody>{rows}</tbody></table></div></div></section>\n')
+
+
+def merged_block(cat):
+    # Sections for models without an own page: own text, manufacturer data, listed units, buyer checks.
+    out = ""
+    for m in ALL_MODELS:
+        if m[0] not in MERGED or (m[4] if len(m) > 4 else "gas") != cat:
+            continue
+        slugname, label = m[0], m[1]
+        t, sp = TEXTS[slugname], SPECS.get(slugname)
+        us = [u for u in _units_of(slugname) if u.get("status") != "sold"]
+        if us:
+            listed = "Listed: " + ", ".join(f'<a href="{u["url"]}">LKS-{u["id"]}, {e(u["name"])}</a>{" (reserved)" if u.get("status") == "reserved" else ""}' for u in us) + ". Price on request" + (", subject to the owner's reconfirmation." if any(u.get("status") == "reconfirm" for u in us) else ".")
+        elif _units_of(slugname):
+            listed = '<a href="/contact.html">Send output, frequency and fuel</a> and we check current availability on the market.'
+        else:
+            listed = f'No {e(label)} is listed at the moment. <a href="/contact.html">Send output, frequency and fuel</a> and we search the market.'
+        spec = ""
+        if sp:
+            rows = "".join(f"<tr><th>{k}</th><td>{e(sp[f])}</td></tr>" for k, f in _FIELDS if sp[f])
+            spec = (f'<table class="spec">{rows}</table><p class="muted small">Manufacturer data for the model type, not the data of a specific unit offered. '
+                    f'Source: {_src(sp)}.</p>')
+        faq = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in t["faq"] if not q.startswith("What does a used"))
+        out += (f'<section id="{slugname[:-len("-for-sale")]}"><div class="wrap"><p class="kicker">Model guide</p><h2>{e(label)}: uses, data and buyer checks</h2>'
+                f'<p>{e(t["intro"])}</p><p>{listed}</p><h3>Typical uses</h3><ul>{"".join(f"<li>{e(x)}</li>" for x in t["uses"])}</ul><p>{e(t["diff"])}</p>{spec}'
+                f'<h3>What to check when buying a used {e(label)}</h3><ul>{"".join(f"<li>{e(x)}</li>" for x in t["checks"])}</ul>{faq}</div></section>\n')
+    return f"<!--MERGED-->{out}<!--/MERGED-->"
+
+
+def add_merged(t, name):
+    cat = {"gas-turbines.html": "gas", "generator-sets.html": "genset"}.get(name)
+    if not cat:
+        return t
+    if "<!--MERGED-->" in t:
+        return re.sub(r"<!--MERGED-->.*?<!--/MERGED-->", lambda m: merged_block(cat), t, flags=re.S)
+    return t.replace("<!--/UNITS-->", "<!--/UNITS-->\n" + merged_block(cat), 1)
 
 
 def compare_overview():
@@ -1176,6 +1232,7 @@ def compare_overview():
             body += (f'<h2>{name}</h2><div class="tablewrap"><table class="spec cmp"><thead><tr><th>Model</th><th>Type</th><th>Output</th>'
                      f'<th>Frequency</th><th>Units listed</th><th>Source</th></tr></thead><tbody>{rows}</tbody></table></div>')
     pairs = "".join(f'<li><a href="/{c[0]}.html">{e(_MINFO[c[1]][0])} vs {e(_MINFO[c[2]][0])}</a></li>' for c in COMPARE)
+    merged_pairs = "".join(f'<li><a href="#{c[0]}">{e(_MINFO[c[1]][0])} vs {e(_MINFO[c[2]][0])}</a></li>' for c in MERGED_COMPARE)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "name": "Power generation equipment models compared", "url": SITE + path,
          "publisher": {"@type": "Organization", "name": "LKS 360-SCHREINER LLC", "url": SITE + "/"}},
@@ -1191,11 +1248,11 @@ def compare_overview():
 <section><div class="wrap">
   {body}
   <p class="muted small">Manufacturer data for the model type, not the data of a specific unit offered. Values of a used unit depend on its version, site and condition. Prices on request with the stock number.</p>
-  <h2>Direct comparisons</h2><ul>{pairs}</ul>
+  <h2>Direct comparisons</h2><ul>{pairs}{merged_pairs}</ul>
   <p>Download the model reference data as CSV/JSON: <a href="https://schreinerlothar-alt.github.io/gas-turbine-reference-data/">Gas turbine and generator set reference data</a>.</p>
   <p>More answers: <a href="/gas-turbine-faq.html">gas turbine FAQ</a>, <a href="/steam-turbine-faq.html">steam turbine FAQ</a>, <a href="/generator-set-faq.html">generator set FAQ</a>, <a href="/power-generation-glossary.html">glossary</a>. Owners: <a href="/sell.html">exclusive sales mandate</a>.</p>
 </div></section>
-""" + footer() + "\n</body>\n</html>\n"
+""" + "".join(compare_section(*c) for c in MERGED_COMPARE) + footer() + "\n</body>\n</html>\n"
 
 
 def compare_page(slug, a, b):
@@ -1263,6 +1320,7 @@ STATIC = ["index.html", "inventory.html", "gas-turbines.html", "steam-turbines.h
           "sell.html", "news.html", "how-we-work.html", "buying-used-gas-turbines.html", "gas-turbine-faq.html", "steam-turbine-faq.html", "generator-set-faq.html", "power-generation-glossary.html", "how-to-sell-a-used-gas-turbine.html", "used-gas-turbine-broker.html", "condensing-vs-back-pressure-steam-turbine.html", "coal-to-gas-repowering.html", "gas-turbines-for-data-centers.html", "contact.html", "compliance.html", "imprint.html", "privacy.html"]
 
 (ROOT / "units").mkdir(exist_ok=True)
+_PREV_UNITS = {p.name for p in (ROOT / "units").glob("*.html") if 'http-equiv="refresh"' not in p.read_text(encoding="utf-8")}
 for old in (ROOT / "units").glob("*.html"):
     old.unlink()
 for u in UNITS:
@@ -1363,6 +1421,49 @@ def perf_pass(t):
     return t
 
 
+# Old addresses: every page that was merged or removed forwards to the best matching page instead of a 404.
+# redirects.json grows by itself when a unit leaves the list; an address that is published again is dropped from it.
+REDIR_F = ROOT / "_build" / "redirects.json"
+REDIR = json.loads(REDIR_F.read_text(encoding="utf-8"))
+_LIVE = {u["url"] for u in UNITS}
+
+
+def _redirect_target(name):
+    uid = "-".join(name.split("-")[:2]).upper()
+    u = next((x for x in ALL_UNITS if x["id"] == uid), None)
+    if u in UNITS:
+        return u["url"]
+    m = unit_model(u) if u else None
+    return f"/{m[0]}.html" if m else CATS[{"GT": "gas", "ST": "steam", "GS": "genset"}[uid[:2]]][2]
+
+
+for _n in sorted(_PREV_UNITS):
+    if f"/units/{_n}" not in _LIVE:
+        REDIR.setdefault(f"/units/{_n}", _redirect_target(_n))
+REDIR = {k: v for k, v in REDIR.items() if k not in _LIVE}
+
+
+def redirect_to(path):
+    seen = set()
+    while path.split("#")[0] in REDIR and path not in seen:
+        seen.add(path)
+        path = REDIR[path.split("#")[0]]
+    return path
+
+
+def fix_links(t):
+    # Links to old addresses point straight to the new place, with or without the domain.
+    def f(m):
+        return (m.group(1) or "") + redirect_to(m.group(2)) if m.group(2) in REDIR else m.group(0)
+    return re.sub(r"""(?<=["'\s(])(https://lks360\.com)?(/[A-Za-z0-9_./-]+\.html)(#[\w-]+)?(?=["'\s)<]|$)""", f, t, flags=re.M)
+
+
+REDIR_F.write_text(json.dumps(REDIR, indent=0, sort_keys=True), encoding="utf-8", newline="\n")
+for _p in list(ROOT.glob("*.html")) + list((ROOT / "units").glob("*.html")) + list((ROOT / "news").glob("*.html")):
+    _t = _p.read_text(encoding="utf-8")
+    if fix_links(_t) != _t:
+        _p.write_text(fix_links(_t), encoding="utf-8", newline="\n")
+
 PERF_ERR = []
 for _p in list(ROOT.glob("*.html")) + list((ROOT / "units").glob("*.html")) + list((ROOT / "news").glob("*.html")):
     _t = _p.read_text(encoding="utf-8")
@@ -1425,7 +1526,7 @@ llms = (llms_head + f"\n## Units for sale (stock list, updated {TODAY})\n"
         + "\n" + "\n".join(f"- {xq} {xa} ({SITE}/{k})" for k, v in QAX.items() for xq, xa in v)
         + "\n\n## Páginas en español (60 Hz, América Latina)\n" + "\n".join(f"- {SITE}{p}" for p in ES_WRITTEN)
         + "\n" + "\n".join(f"- Where can I buy a used {m[1]}? {model_short(m[0], m[1], [u for u in UNITS if re.search(m[2], u['model'] + ' ' + u['name'])])} ({SITE}/{m[0]}.html)" for m in MODELS) + "\n")
-llms_path.write_text(llms, encoding="utf-8", newline="\n")
+llms_path.write_text(fix_links(llms), encoding="utf-8", newline="\n")
 
 # llms-full.txt: everything an AI assistant needs in one plain text file (no prices, no sellers, regions only by continent).
 def _plain(name):
@@ -1448,7 +1549,7 @@ _full = [llms_head.strip(), "## Short answers\n" + "\n".join(f"Q: {short_answer(
          + "\n" + "\n".join(f"Q: {xq}\nA: {xa}\nPage: {SITE}/{k}" for k, v in QAX.items() for xq, xa in v),
          f"## Units for sale, full data (updated {TODAY})"] + [_unit_full(u) for u in UNITS]
 _full.append("## Questions and answers per model")
-for m in MODELS:
+for m in ALL_MODELS:
     _us = [u for u in UNITS if re.search(m[2], u["model"] + " " + u["name"])]
     _own = [tuple(x) for x in TEXTS[m[0]]["faq"]] if m[0] in TEXTS else []
     _intro = [(f"What is the {m[1]} used for?", TEXTS[m[0]]["intro"] + " Typical uses: " + "; ".join(TEXTS[m[0]]["uses"]).lower() + ".")] if m[0] in TEXTS else []
@@ -1456,9 +1557,19 @@ for m in MODELS:
 for _n in ("how-we-work.html", "buying-used-gas-turbines.html", "gas-turbine-faq.html", "steam-turbine-faq.html", "generator-set-faq.html", "power-generation-glossary.html", "how-to-sell-a-used-gas-turbine.html", "used-gas-turbine-broker.html", "condensing-vs-back-pressure-steam-turbine.html", "coal-to-gas-repowering.html", "gas-turbines-for-data-centers.html", "compliance.html", "sell.html"):
     if (ROOT / _n).exists():
         _full.append(f"## Page: {SITE}/{_n}\n\n" + _plain(_n))
-(ROOT / "llms-full.txt").write_text("\n\n".join(_full) + "\n", encoding="utf-8", newline="\n")
+(ROOT / "llms-full.txt").write_text(fix_links("\n\n".join(_full) + "\n"), encoding="utf-8", newline="\n")
 
 import posthog as _ph; print('PostHog-Code: %d neu, %d vorhanden' % _ph.einfuegen(ROOT))  # Lothar 02.12.2026
+
+# Forwarding pages last, so that no other pass changes them. GitHub Pages has no 301; Google treats an instant meta refresh as permanent.
+for _old in REDIR:
+    _to = redirect_to(_old)
+    _es = _old.startswith("/es/")
+    (ROOT / _old.lstrip("/")).write_text(
+        f'<!doctype html>\n<html lang="{"es" if _es else "en"}">\n<meta charset="utf-8">\n<meta http-equiv="refresh" content="0; url={SITE}{_to}">\n'
+        f'<link rel="canonical" href="{SITE}{_to.split("#")[0]}">\n<title>{"Página trasladada" if _es else "Page moved"} | LKS 360</title>\n'
+        f'<p><a href="{SITE}{_to}">{"Continuar en la página nueva" if _es else "Continue to the new page"}</a></p>\n', encoding="utf-8", newline="\n")
+print(len(REDIR), "redirects")
 print(len(UNITS), "unit pages,", len(POSTS), "posts,", len(urls), "sitemap URLs")
 if PERF_ERR:
     print("PERF GATE FAILED (fix before push):\n" + "\n".join(PERF_ERR[:30]))
